@@ -1,0 +1,10 @@
+{"_note": "Opposition to AI infrastructure. Updated by hand. Each incident needs a source; 'checked' says whether it has been confirmed against court, police or the original report (false = secondary reporting only). Motive: jobs | local costs (power, water, noise, land) | anti-technology | state attack | unclear.",
+ "counts": [
+  ["US protests against data centres since 2025", "340+", "over 80% of them in 2026", "ACLED, US data-centre unrest report (2026)"],
+  ["US projects blocked or delayed, first half of 2026", "about 120", "worth roughly $200bn; about 75 in Q1, 45 in Q2", "Data Center Watch, as reported by Newsweek and Bloomberg"]],
+ "incidents": [
+  ["2021-04", "US (Virginia target)", "Man arrested for plotting to bomb Amazon Web Services data centres; later convicted", "anti-technology", "plot", "National Interest; US Department of Justice", false],
+  ["2025-11", "France (Meudon)", "Arson on equipment at an AI campus construction site, claimed by an anarchist group", "anti-technology", "attack", "S-RM, 2026 Q3", false],
+  ["2026-04", "US (Indianapolis)", "13 shots fired into the home of a councillor who backed a data centre; note read 'no data centers'", "local costs", "attack", "ACLED; Soufan Center", false],
+  ["2026", "Bahrain", "Iran claimed attacks on Amazon data infrastructure; satellite images reportedly show damage", "state attack", "attack", "CSIS", false]]
+}

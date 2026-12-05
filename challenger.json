@@ -1,0 +1,16 @@
+{"_note": "Updated by hand from each monthly Challenger, Gray & Christmas job-cuts report (challengergray.com/blog/category/job-cuts-report/). Figures are announced US job cuts. Add one row per month.",
+ "monthly": [
+  ["2026-01-01", 108435, 7624, 22291],
+  ["2026-02-01", 48307, 4680, 11039],
+  ["2026-03-01", 60620, 15341, 18720],
+  ["2026-04-01", 83387, 21490, 33361],
+  ["2026-05-01", 97006, 38579, 38242],
+  ["2026-06-01", 45849, 14029, 15503],
+  ["2026-07-01", 33429, 10970, 9867],
+  ["2026-08-01", 52881, 3462, 6103],
+  ["2026-09-01", 43281, 3961, 10799],
+  ["2026-10-01", 43994, 1265, 5576],
+  ["2026-11-01", 75321, 20992, 6949]],
+ "monthly_columns": ["month", "all announced cuts", "AI-cited cuts", "technology sector cuts"],
+ "years": {"2023": [721677, 4247, 168032], "2024": [761358, null, 133988], "2025": [1206374, 54836, 154445]}
+}
