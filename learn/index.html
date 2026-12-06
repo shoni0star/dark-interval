@@ -1,0 +1,215 @@
+<!doctype html>
+<title>Machines and Riots</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a private study deck
+   IDEA a printed broadside of 1830 crossed with an index card: wood-type headings on hedgerow green, straw for what matters
+   PICTURE the card itself, large and centred, with a drawn scene strip (barn, hustings, field, switchboard)
+   COLOUR hedgerow green ground band, paper white card, ink, straw accent, brick for flags
+   TYPE Zilla Slab + Source Sans 3
+   LAYOUT laptop: green band with title, tabs and progress; card centred beneath. Phone: same order, card full width */
+:root{color-scheme:light dark;--bg:light-dark(#eef1ec,#101712);--band:light-dark(#1f3d2b,#16281d);--card:light-dark(#ffffff,#1b241e);--ink:light-dark(#18201b,#e8ede9);--soft:light-dark(#53605a,#a9b5ae);--line:light-dark(#d5dcd6,#2e3a33);--straw:light-dark(#e2a91c,#f0c24a);--strawbg:light-dark(#fbf0cf,#3a3118);--brick:light-dark(#b23a2a,#ff8a76);--ok:light-dark(#2d7a46,#7fd69b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{background:var(--band);color:#f3f1e6;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:0;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:820px;margin:0 auto}
+h1{font:700 clamp(32px,6vw,48px)/1.05 "Zilla Slab",Georgia,serif;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:#cfd8cf;margin:0 0 18px;font-size:16px}
+.bar{height:8px;background:#2f5640;border-radius:4px;overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:var(--straw);width:0}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{font:600 16px "Source Sans 3",sans-serif;background:transparent;color:#dfe6df;border:0;border-radius:10px 10px 0 0;padding:12px 16px;min-height:44px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+main{padding:24px max(5vw,16px,env(safe-area-inset-right,0px)) 64px max(5vw,16px,env(safe-area-inset-left,0px))}
+.chart{margin:4px 0 16px}.ct{font-weight:600;font-size:15px;margin:0 0 8px}.cn{font-size:13px;color:var(--soft);margin:6px 0 0}.csvg{display:block;width:100%;height:auto}.hbs{display:grid;gap:8px}.hbr span{display:block;font-size:14px;color:var(--soft)}.tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line)}.tl li{position:relative;margin:0 0 10px;padding-left:6px}.tl li:before{content:"";position:absolute;left:-21px;top:7px;width:10px;height:10px;border-radius:50%;background:#c9962c}.tl b{display:block;font-size:15px}.tl span{font-size:15px;color:var(--soft)}
+.pbars{display:grid;gap:10px;margin:6px 0 16px}.pbr{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px;align-items:center}.pbr b{display:block;font-size:15px}.pbr span{font-size:13px;color:var(--soft)}.pb{display:flex;align-items:center;gap:6px;height:16px;margin:2px 0}.pb i{display:block;height:9px;border-radius:2px;min-width:2px}.pb em{font-style:normal;font-size:13px;color:var(--soft)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.scene{height:150px;background:var(--strawbg);display:block;width:100%}
+.in{padding:22px clamp(18px,4vw,36px) 26px}
+.meta{color:var(--soft);font-size:15px;margin:0 0 4px}
+h2{font:700 clamp(26px,4.5vw,34px)/1.1 "Zilla Slab",Georgia,serif;letter-spacing:-.01em;margin:0 0 14px}
+.fig{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 14px;padding:12px 14px;background:var(--strawbg);border-radius:10px}
+.fig b{font:700 clamp(28px,6vw,40px)/1 "Zilla Slab",serif;white-space:nowrap}
+.fig span{color:var(--soft);font-size:15px;flex:1 1 220px}
+blockquote{margin:16px 0;padding:4px 0 4px 16px;border-left:4px solid var(--straw);font-style:italic}
+.src{font-size:15px;color:var(--soft)}
+.src a{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+.status{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:6px;background:var(--bg);font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.btn{font:600 16px "Source Sans 3",sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.main{background:var(--band);color:#fff;border-color:var(--band)}
+.btn.flag{color:var(--brick);border-color:color-mix(in srgb,var(--brick) 40%,transparent);margin-left:auto}
+.btn:hover{filter:brightness(1.07)}.btn:focus-visible,nav button:focus-visible,.opt:focus-visible{outline:3px solid var(--straw);outline-offset:2px}
+.opts{display:grid;gap:10px;margin-top:8px}
+.opt{text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;padding:12px 14px;min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.opt.wrong{border-color:var(--brick);background:color-mix(in srgb,var(--brick) 12%,var(--card))}
+.flagged{margin-top:14px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--brick) 10%,var(--card));color:var(--ink);font-size:15px}
+textarea{width:100%;font:16px "Source Sans 3",sans-serif;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:80px;margin-top:10px}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.dots button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--soft);font-size:12px;cursor:pointer;padding:0}
+.dots button.seen{background:var(--band);color:#fff;border-color:var(--band)}
+.dots button.cur{outline:3px solid var(--straw)}
+ul.gaps{padding-left:20px}ul.gaps li{margin:8px 0}
+.note{color:var(--soft);font-size:15px}
+</style>
+
+<header class="band"><div class="wrap">
+  <h1>Machines and riots</h1>
+  <p class="sub">Chapter 2 study deck. Watch the overview, read each card (check the source if you like), then test yourself.</p>
+  <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+  <nav role="tablist">
+    <button role="tab" data-v="watch" aria-selected="true">Watch</button>
+    <button role="tab" data-v="learn" aria-selected="false">Learn</button>
+    <button role="tab" data-v="quiz" aria-selected="false">Quiz</button>
+    <button role="tab" data-v="scen" aria-selected="false">What happened next?</button>
+    <button role="tab" data-v="gaps" aria-selected="false">Not yet covered</button>
+  </nav>
+</div></header>
+<main><div class="wrap" id="view"><p class="note">Loading the deck…</p></div></main>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?esc(u):'#';
+const KEY='di-ch2-v1';
+let D=null,db=null,flags={};
+let S={view:'watch',i:0,seen:{},box:{},qi:null,si:0,picked:null,flagOpen:false};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({i:S.i,seen:S.seen,box:S.box,si:S.si}))}catch(e){}};
+const view=document.getElementById('view');
+
+const SCENES={
+mill:`<rect width="800" height="150" fill="var(--strawbg)"/><path d="M0 150V112Q160 92 330 106T640 98T800 104V150Z" fill="#8a9a6a"/><path d="M0 150V126Q220 112 420 124T800 120V150Z" fill="#6f8452"/><rect x="420" y="40" width="210" height="84" fill="#8b7b66"/><path d="M412 44L525 14L638 44Z" fill="#5b4b3c"/><rect x="590" y="6" width="16" height="40" fill="#5b4b3c"/>${[0,1,2,3,4,5].map(k=>`<rect x="${434+k*32}" y="54" width="18" height="22" fill="#e9c46a"/><rect x="${434+k*32}" y="88" width="18" height="22" fill="#e9c46a"/>`).join('')}<rect x="512" y="100" width="26" height="24" fill="#3a2a1e"/><g fill="#3a2a1e"><circle cx="190" cy="104" r="6"/><rect x="186" y="110" width="8" height="18"/><path d="M194 112L214 96" stroke="#3a2a1e" stroke-width="4"/><rect x="208" y="88" width="14" height="9" transform="rotate(-38 215 92)"/><circle cx="246" cy="108" r="6"/><rect x="242" y="114" width="8" height="16"/></g>`,
+barn:`<rect width="800" height="150" fill="var(--strawbg)"/><path d="M0 150V118Q200 98 400 112T800 104V150Z" fill="#8fae6b"/><path d="M470 118V66L540 30L610 66V118Z" fill="#7a4a2c"/><path d="M462 70L540 24L618 70" fill="none" stroke="#4d2c18" stroke-width="8"/><rect x="522" y="78" width="36" height="40" fill="#3a2414"/>${[0,1,2,3,4].map(k=>`<g transform="translate(${90+k*62} ${92+(k%2)*6})"><path d="M0 30L14 0L28 30Z" fill="#e2b64a"/><path d="M8 30L14 6L20 30Z" fill="#c9962c"/></g>`).join('')}<circle cx="700" cy="36" r="18" fill="#f3d27a"/>`,
+hustings:`<rect width="800" height="150" fill="var(--strawbg)"/><rect x="250" y="70" width="300" height="20" fill="#7a4a2c"/><rect x="262" y="90" width="12" height="60" fill="#4d2c18"/><rect x="526" y="90" width="12" height="60" fill="#4d2c18"/><path d="M240 70L400 34L560 70Z" fill="#1f3d2b"/>${[0,1,2].map(k=>`<g transform="translate(${330+k*60} 40)"><circle cx="10" cy="8" r="8" fill="#2b2b2b"/><rect x="2" y="16" width="16" height="14" rx="3" fill="#2b2b2b"/></g>`).join('')}${Array.from({length:14},(_,k)=>`<g transform="translate(${40+k*54} ${112+(k%3)*6})"><circle cx="10" cy="6" r="7" fill="#5b4636"/><rect x="2" y="13" width="16" height="30" rx="5" fill="${k%2?'#6b5a48':'#7f6a52'}"/></g>`).join('')}`,
+field:`<rect width="800" height="150" fill="var(--strawbg)"/>${[0,1,2,3].map(k=>`<path d="M0 ${150-k*12}Q400 ${118-k*16} 800 ${140-k*10}V150H0Z" fill="${['#c9962c','#d9a93e','#a7bb73','#8fae6b'][k]}" opacity=".9"/>`).join('')}<g transform="translate(560 60)"><rect width="110" height="44" rx="6" fill="#6f7a80"/><circle cx="22" cy="48" r="16" fill="#3a3a3a"/><circle cx="88" cy="48" r="16" fill="#3a3a3a"/><rect x="74" y="-18" width="12" height="20" fill="#4a4a4a"/></g>`,
+switchboard:`<rect width="800" height="150" fill="var(--strawbg)"/><rect x="160" y="20" width="480" height="110" rx="8" fill="#5a3b26"/>${Array.from({length:30},(_,k)=>`<circle cx="${190+(k%10)*46}" cy="${42+Math.floor(k/10)*26}" r="6" fill="#1a1a1a"/>`).join('')}<path d="M236 68Q300 128 374 94M420 42Q470 120 558 68" fill="none" stroke="#b23a2a" stroke-width="4"/><rect x="160" y="118" width="480" height="14" fill="#3e2918"/>`};
+const scene=n=>`<svg class="scene" viewBox="0 0 800 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${SCENES[n]||SCENES.barn}</svg>`;
+const secScene=['field','mill','barn','hustings','switchboard'];
+
+function srcBlock(c){
+  return `<p class="src">Source: <a href="${safeUrl(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a>${c.extra?` · <a href="${safeUrl(c.extra.url)}" target="_blank" rel="noopener">${esc(c.extra.label)}</a>`:''}<br><span class="status">${esc(c.read)}</span>${c.grade?`<br><span class="status"><b>Reliability:</b> ${esc(c.grade)} <span style="opacity:.8">(A strongest, D weakest)</span></span>`:''}</p>`;
+}
+function flagBlock(c){
+  const f=flags[c.id];
+  let h=f?`<div class="flagged"><b>Flagged:</b> ${esc(f.note||'no note')}</div>`:'';
+  if(S.flagOpen===c.id)h+=`<textarea id="flagnote" placeholder="What didn't hold? (optional)"></textarea><div class="row"><button class="btn" data-a="flagcancel">Cancel</button><button class="btn main" data-a="flagsave" data-id="${esc(c.id)}">Save flag</button></div>`;
+  return h;
+}
+function chart(ch){
+  const T=ch.title?`<p class="ct">${esc(ch.title)}</p>`:'',N=ch.note?`<p class="cn">${esc(ch.note)}</p>`:'';
+  let h='';
+  if(ch.type==='hbars'){const mx=Math.max(...ch.bars.map(b=>b[1]))||1;
+    h=`<div class="hbs">${ch.bars.map(b=>`<div class="hbr"><span>${esc(b[0])}</span><div class="pb"><i style="width:${b[1]/mx*78}%;background:${b[3]}"></i><em>${esc(b[2])}</em></div></div>`).join('')}</div>`}
+  else if(ch.type==='pairs'){const mx=Math.max(...ch.rows.flatMap(r=>[r[2],r[3]]));
+    h=`<p class="cn" style="margin:0 0 6px">${ch.keys.map(k=>`<b style="color:${k[1]}">■ ${esc(k[0])}</b>`).join(' &nbsp; ')}</p><div class="pbars">${ch.rows.map(r=>`<div class="pbr"><div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div><div><div class="pb"><i style="width:${r[2]/mx*100}%;background:${ch.keys[0][1]}"></i><em>${r[2].toFixed(2)}</em></div><div class="pb"><i style="width:${r[3]/mx*100}%;background:${ch.keys[1][1]}"></i><em>${r[3].toFixed(2)}</em></div></div></div>`).join('')}</div>`}
+  else if(ch.type==='range'){const W=400,x=v=>20+(v-ch.min)/(ch.max-ch.min)*(W-40);
+    let g=`<line x1="20" x2="${W-20}" y1="60" y2="60" stroke="var(--soft)" stroke-width="2"/>`;
+    g+=ch.ticks.map(t=>`<line x1="${x(t)}" x2="${x(t)}" y1="54" y2="66" stroke="var(--soft)"/><text x="${x(t)}" y="90" text-anchor="middle" font-size="15" fill="var(--soft)">${t}</text>`).join('');
+    if(ch.band){const[a,b,l]=ch.band;g+=`<rect x="${x(a)}" y="46" width="${Math.max(x(b)-x(a),4)}" height="28" rx="4" fill="${ch.color}" opacity=".85"/><text x="${(x(a)+x(b))/2}" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">${esc(l)}</text>`}
+    if(ch.ref){const[v,l]=ch.ref;g+=`<line x1="${x(v)}" x2="${x(v)}" y1="40" y2="80" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 3"/><text x="${x(v)}" y="112" text-anchor="middle" font-size="14" fill="var(--ink)">${esc(l)}</text>`}
+    h=`<svg viewBox="0 0 ${W} 120" class="csvg" role="img" aria-label="${esc(ch.title)}">${g}</svg>`}
+  else if(ch.type==='timeline'){h=`<ol class="tl">${ch.items.map(i=>`<li><b>${esc(i[0])}</b><span>${esc(i[1])}</span></li>`).join('')}</ol>`}
+  else if(ch.type==='line'){const W=440,H=280,m={l:44,r:92,t:22,b:28},all=ch.series.flatMap(s=>s.data),x0=Math.min(...all.map(p=>p[0])),x1=Math.max(...all.map(p=>p[0])),y1=Math.ceil(Math.max(...all.map(p=>p[1]))/2000)*2000,
+    X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-v/y1*(H-m.t-m.b);
+    let g='';for(let v=0;v<=y1;v+=2000)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${m.l-8}" y="${Y(v)+6}" text-anchor="end" font-size="13" fill="var(--soft)">${v?'$'+v/1000+'k':'0'}</text>`;
+    for(let t=1700;t<=1900;t+=50)g+=`<text x="${X(t)}" y="${H-6}" text-anchor="middle" font-size="13" fill="var(--soft)">${t}</text>`;
+    (ch.mark||[]).forEach(t=>g+=`<line x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--soft)" stroke-dasharray="3 4" opacity=".6"/><text x="${X(t)}" y="${m.t-8}" text-anchor="middle" font-size="12" fill="var(--soft)">${t}</text>`);
+    const ends=ch.series.map(s=>({s,y:Y(s.data[s.data.length-1][1])})).sort((a,b)=>a.y-b.y);for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<16)ends[i].y=ends[i-1].y+16;
+    ch.series.forEach(s=>g+=`<polyline fill="none" stroke="${s.color}" stroke-width="2.5" stroke-linejoin="round" points="${s.data.map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')}"/>`);
+    ends.forEach(e=>g+=`<text x="${W-m.r+8}" y="${e.y+6}" font-size="13" font-weight="600" fill="${e.s.color}">${esc(e.s.name)}</text>`);
+    h=`<svg viewBox="0 0 ${W} ${H}" class="csvg" role="img" aria-label="${esc(ch.title)}">${g}</svg>`}
+  return `<figure class="chart">${T}${h}${N}</figure>`;
+}
+function cardBody(c){
+  return `<p class="meta">${esc(D.sections[c.section])}</p><h2>${esc(c.title)}</h2>
+  ${c.figure?`<div class="fig"><b>${esc(c.figure)}</b><span>${esc(c.figureLabel)}</span></div>`:''}${c.chart?chart(c.chart):''}
+  <p>${esc(c.body)}</p>${c.quote?`<blockquote>“${esc(c.quote)}”</blockquote>`:''}${srcBlock(c)}`;
+}
+function learn(){
+  const c=D.cards[S.i];
+  const dots=D.cards.map((k,j)=>`<button class="${S.seen[k.id]?'seen':''} ${j===S.i?'cur':''}" data-a="go" data-i="${j}" aria-label="Card ${j+1}: ${esc(k.title)}">${j+1}</button>`).join('');
+  return `<div class="dots">${dots}</div><article class="card">${scene(secScene[c.section])}<div class="in">${cardBody(c)}
+  <div class="row"><button class="btn" data-a="prev" ${S.i?'':'disabled'}>Back</button><button class="btn main" data-a="next">${S.i<D.cards.length-1?'Got it, next':'Got it'}</button>${db?`<button class="btn flag" data-a="flag" data-id="${esc(c.id)}">Didn't hold</button>`:''}</div>${flagBlock(c)}</div></article>`;
+}
+function pickQ(){
+  const pool=D.cards.filter(c=>S.seen[c.id]&&!flags[c.id]);
+  if(!pool.length)return null;
+  const min=Math.min(...pool.map(c=>S.box[c.id]||0));
+  const low=pool.filter(c=>(S.box[c.id]||0)===min);
+  return low[Math.floor(Math.random()*low.length)].id;
+}
+function quiz(){
+  if(!S.qi||!S.seen[S.qi])S.qi=pickQ();
+  if(!S.qi)return `<article class="card"><div class="in"><h2>Read some cards first</h2><p>The quiz only asks about cards you've marked "Got it" in Learn. Flagged cards are left out.</p><button class="btn main" data-a="tab" data-v="learn">Go to Learn</button></div></article>`;
+  const c=D.cards.find(k=>k.id===S.qi);
+  const n=D.cards.filter(k=>S.seen[k.id]);const strong=n.filter(k=>(S.box[k.id]||0)>=2).length;
+  const opts=c.q.options.map((o,j)=>{let cl='';if(S.picked!==null){if(j===c.q.answer)cl='right';else if(j===S.picked)cl='wrong'}return `<button class="opt ${cl}" data-a="ans" data-j="${j}" ${S.picked!==null?'disabled':''}>${esc(o)}</button>`}).join('');
+  const after=S.picked===null?'':`<p style="margin-top:16px"><b>${S.picked===c.q.answer?'Right.':'Not quite.'}</b> ${esc(c.body)}</p>${c.quote?`<blockquote>“${esc(c.quote)}”</blockquote>`:''}${srcBlock(c)}<div class="row"><button class="btn main" data-a="nextq">Next question</button></div>`;
+  return `<p class="note">${strong} of ${n.length} learned cards answered right twice in a row or more. Misses come back sooner.</p><article class="card"><div class="in"><p class="meta">${esc(c.title)}</p><h2>${esc(c.q.prompt)}</h2><div class="opts">${opts}</div>${after}</div></article>`;
+}
+function scen(){
+  const s=D.scenarios[S.si];
+  const ready=s.cards.every(id=>S.seen[id]);
+  const opts=s.options.map((o,j)=>{let cl='';if(S.picked!==null){if(j===s.answer)cl='right';else if(j===S.picked)cl='wrong'}return `<button class="opt ${cl}" data-a="sans" data-j="${j}" ${S.picked!==null?'disabled':''}>${esc(o)}</button>`}).join('');
+  const linked=s.cards.map(id=>{const j=D.cards.findIndex(c=>c.id===id);return `<button class="btn" data-a="go" data-i="${j}">Card ${j+1}: ${esc(D.cards[j].title)}</button>`}).join('');
+  return `<div class="dots">${D.scenarios.map((x,j)=>`<button class="${j===S.si?'cur':''}" data-a="sgo" data-i="${j}" aria-label="${esc(x.place)}">${j+1}</button>`).join('')}</div>
+  <article class="card">${scene(s.scene)}<div class="in"><p class="meta">${esc(s.place)}</p><p>${esc(s.setup)}</p><h2>${esc(s.question)}</h2>
+  ${ready?'':`<p class="note">You haven't read the cards behind this one yet. Try it anyway, or read them first.</p>`}
+  <div class="opts">${opts}</div>${S.picked===null?'':`<p style="margin-top:16px"><b>${S.picked===s.answer?'Yes.':'Not quite.'}</b> ${esc(s.reveal)}</p><div class="row">${linked}</div><div class="row"><button class="btn main" data-a="snext">Next scene</button></div>`}</div></article>`;
+}
+const VIDS=[
+ {f:'ch2-v1-background.mp4',t:'Why Britain went first',d:'The background before the riots: why industrialisation started in Britain (still debated), slow early growth, enclosure, poor relief topping up wages, the threshing machine and the old voting system.'},
+ {f:'ch2-v5-who-were-luddites.mp4',t:'Who were the Luddites?',d:'The story from 1811 to 1817: the Nottinghamshire knitters, the Yorkshire croppers and the Lancashire weavers, the made-up General Ludd, and why 1811–12 was so hard. Made from a separate notebook of eleven Luddite sources.'},
+ {f:'ch2-v6-hate-machines.mp4',t:'Did the Luddites hate machines?',d:"Hobsbawm's 'collective bargaining by riot': what each group was really fighting over, why some machines were spared, and machine-breaking in France for comparison."},
+ {f:'ch2-v7-crushed.mp4',t:'How Britain crushed the Luddites',d:"The Frame Breaking Act, Byron's speech, 12,000 troops, spies, the York trials, and how the movement faded by 1817. The number hanged differs between sources (see the card)."},
+ {f:'ch2-v2-wage-squeeze.mp4',t:'The wage squeeze',d:'Output per worker up about 46%, wages about 12% (1780–1840) on Allen\'s figures; newer estimates shrink that gap (see the card). What softened or sharpened the pain locally, the evidence linking machines to the riots, and how the riots spread.'},
+ {f:'ch2-v3-swing-to-reform.mp4',t:'From Swing to the Reform Act',d:'How the Swing riots of 1830 fed into the Great Reform Act of 1832.'},
+ {f:'ch2-v4-who-pays.mp4',t:'Who pays when jobs go',d:'Then and now: the workers already in the job, layoffs in a slump, retraining, compensation and backlash, the counter-view, and early AI evidence.'}];
+function watch(){
+  const k=Math.min(S.vi||0,VIDS.length-1),v=VIDS[k];
+  const list=VIDS.map((x,j)=>`<button class="btn ${j===k?'main':''}" data-a="vid" data-i="${j}">${j+1}. ${esc(x.t)}</button>`).join('');
+  return `<div class="row" style="margin:0 0 12px">${list}</div><article class="card"><video controls preload="metadata" playsinline src="${v.f}" style="display:block;width:100%;max-height:min(70vh,calc(100vh - 220px));object-fit:contain;background:#000"></video><div class="in"><h2>${k+1}. ${esc(v.t)}</h2><p>${esc(v.d)}</p><p class="meta">Four short overviews, about a minute and a half each, made with Gemini Notebook from the chapter's sources. They're simplified, overlap a little and don't show the charts they mention, so use the cards for the detail and the sources behind them.</p><div class="row">${k<VIDS.length-1?`<button class="btn main" data-a="vid" data-i="${k+1}">Next video</button>`:''}<button class="btn" data-a="tab" data-v="learn">Go to the cards</button></div></div></article>`;
+}
+function gaps(){
+  return `<article class="card"><div class="in"><h2>Not yet covered</h2><p>This deck holds what we've collected and checked for chapter 2. These are known gaps, to research before the chapter is written:</p><ul class="gaps">${D.gaps.map(g=>`<li>${esc(g)}</li>`).join('')}</ul>
+  ${db?'<p class="note">Flags you\'ve raised: '+(Object.keys(flags).length||'none yet')+'.</p>':''}</div></article>`;
+}
+function render(){
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===S.view));
+  const seen=D.cards.filter(c=>S.seen[c.id]).length;
+  document.getElementById('prog').style.width=(100*seen/D.cards.length)+'%';
+  view.innerHTML={watch,learn,quiz,scen,gaps}[S.view]();
+}
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.view=b.dataset.v;S.picked=null;S.flagOpen=false;render();window.scrollTo(0,0)});
+view.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
+  if(a==='next'){S.seen[D.cards[S.i].id]=true;if(S.i<D.cards.length-1)S.i++;S.flagOpen=false}
+  else if(a==='prev'){S.i=Math.max(0,S.i-1);S.flagOpen=false}
+  else if(a==='go'){S.view='learn';S.i=+b.dataset.i;S.flagOpen=false;S.picked=null}
+  else if(a==='tab'){S.view=b.dataset.v}
+  else if(a==='vid'){S.vi=+b.dataset.i}
+  else if(a==='ans'){const c=D.cards.find(k=>k.id===S.qi);S.picked=+b.dataset.j;S.box[c.id]=S.picked===c.q.answer?(S.box[c.id]||0)+1:0}
+  else if(a==='nextq'){S.picked=null;const last=S.qi;S.qi=pickQ();if(S.qi===last){const p=D.cards.filter(c=>S.seen[c.id]&&!flags[c.id]&&c.id!==last);if(p.length)S.qi=p[Math.floor(Math.random()*p.length)].id}}
+  else if(a==='sans'){S.picked=+b.dataset.j}
+  else if(a==='snext'){S.picked=null;S.si=(S.si+1)%D.scenarios.length}
+  else if(a==='sgo'){S.picked=null;S.si=+b.dataset.i}
+  else if(a==='flag'){S.flagOpen=b.dataset.id}
+  else if(a==='flagcancel'){S.flagOpen=false}
+  else if(a==='flagsave'){const note=(document.getElementById('flagnote')?.value||'').slice(0,1000);const id=b.dataset.id;
+    try{await db.collection('flags').doc(id).set({card:id,note,at:new Date().toISOString()});S.flagOpen=false}catch(err){b.textContent='Could not save, try again'}}
+  save();render();
+  if(['next','prev','go','sgo','snext','nextq'].includes(a))view.scrollIntoView({block:'start'});
+});
+const start=()=>fetch('cards.json').then(r=>r.json()).then(d=>{D=d;if(S.i>=D.cards.length)S.i=0;if(S.si>=D.scenarios.length)S.si=0;render()}).catch(()=>{view.innerHTML='<p class="note">The deck could not load. Try reloading the page.</p>'});
+start();
+window.claude?.use?.('db').then(x=>{db=x;if(!db)return;
+  try{db.collection('flags').onSnapshot(snap=>{flags={};snap.docs.forEach(d=>{const v=d.data();if(v)flags[d.id]=v});if(D)render()},()=>{})}catch(e){}
+  if(D)render();
+}).catch(()=>{});
+}
+</script>

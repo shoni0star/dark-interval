@@ -1,0 +1,2049 @@
+{
+ "chapter": "Chapter 2: Machines and riots",
+ "sections": [
+  "Setting the scene",
+  "The Luddites, 1811–16",
+  "The shock",
+  "The politics",
+  "Who pays, then and now"
+ ],
+ "cards": [
+  {
+   "id": "bg-growth",
+   "section": 0,
+   "title": "Britain grew, slowly at first",
+   "figure": "+38%",
+   "figureLabel": "British GDP per head, 1760 to 1840 (then doubled again by 1913)",
+   "body": "From about 1760, Britain became the first country where machines and coal kept raising how much each worker produced, starting with cotton mills, steam engines and iron. It wasn't a sudden leap. On the long-run Maddison estimates, Britain's GDP per head rose from about $2,900 in 1760 to $4,000 in 1840 (in 2011 dollars, adjusted for prices), then to $8,200 by 1913. China's fell over the same years, from about $1,000 to $850. One surprise: the Dutch were still richer per head than the British in 1800.",
+   "quote": "",
+   "source": "Maddison Project Database, via Our World in Data",
+   "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database",
+   "read": "Figures read from the dataset file we downloaded on 1 Dec. Estimates this far back are rough.",
+   "q": {
+    "prompt": "In 1800, which of these countries had the highest GDP per head?",
+    "options": [
+     "Britain",
+     "The Netherlands",
+     "France",
+     "China"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "line",
+    "title": "GDP per head, 1700–1913 (2011 dollars)",
+    "series": [
+     {
+      "name": "Britain",
+      "color": "#3a9a70",
+      "data": [
+       [
+        1700,
+        2412
+       ],
+       [
+        1705,
+        2630
+       ],
+       [
+        1710,
+        2066
+       ],
+       [
+        1715,
+        2294
+       ],
+       [
+        1720,
+        2715
+       ],
+       [
+        1725,
+        2585
+       ],
+       [
+        1730,
+        2538
+       ],
+       [
+        1735,
+        2576
+       ],
+       [
+        1740,
+        2526
+       ],
+       [
+        1745,
+        2577
+       ],
+       [
+        1750,
+        2702
+       ],
+       [
+        1755,
+        2710
+       ],
+       [
+        1760,
+        2915
+       ],
+       [
+        1765,
+        2853
+       ],
+       [
+        1770,
+        2952
+       ],
+       [
+        1775,
+        2895
+       ],
+       [
+        1780,
+        3049
+       ],
+       [
+        1785,
+        2962
+       ],
+       [
+        1790,
+        3072
+       ],
+       [
+        1795,
+        3207
+       ],
+       [
+        1800,
+        3343
+       ],
+       [
+        1805,
+        3347
+       ],
+       [
+        1810,
+        3478
+       ],
+       [
+        1815,
+        3489
+       ],
+       [
+        1820,
+        3306
+       ],
+       [
+        1825,
+        3521
+       ],
+       [
+        1830,
+        3550
+       ],
+       [
+        1835,
+        3861
+       ],
+       [
+        1840,
+        4018
+       ],
+       [
+        1845,
+        4387
+       ],
+       [
+        1850,
+        4332
+       ],
+       [
+        1855,
+        4748
+       ],
+       [
+        1860,
+        5086
+       ],
+       [
+        1865,
+        5333
+       ],
+       [
+        1870,
+        5829
+       ],
+       [
+        1875,
+        5950
+       ],
+       [
+        1880,
+        5997
+       ],
+       [
+        1885,
+        6132
+       ],
+       [
+        1890,
+        6845
+       ],
+       [
+        1895,
+        6996
+       ],
+       [
+        1900,
+        7594
+       ],
+       [
+        1905,
+        7603
+       ],
+       [
+        1910,
+        7718
+       ],
+       [
+        1913,
+        8212
+       ]
+      ]
+     },
+     {
+      "name": "Netherlands",
+      "color": "#c9962c",
+      "data": [
+       [
+        1700,
+        3377
+       ],
+       [
+        1705,
+        4225
+       ],
+       [
+        1710,
+        4222
+       ],
+       [
+        1715,
+        3793
+       ],
+       [
+        1720,
+        3516
+       ],
+       [
+        1725,
+        3721
+       ],
+       [
+        1730,
+        3693
+       ],
+       [
+        1735,
+        3639
+       ],
+       [
+        1740,
+        3465
+       ],
+       [
+        1745,
+        3602
+       ],
+       [
+        1750,
+        3777
+       ],
+       [
+        1755,
+        3921
+       ],
+       [
+        1760,
+        3963
+       ],
+       [
+        1765,
+        4881
+       ],
+       [
+        1770,
+        4340
+       ],
+       [
+        1775,
+        4486
+       ],
+       [
+        1780,
+        4553
+       ],
+       [
+        1785,
+        4169
+       ],
+       [
+        1790,
+        4199
+       ],
+       [
+        1795,
+        3847
+       ],
+       [
+        1800,
+        4184
+       ],
+       [
+        1805,
+        4184
+       ],
+       [
+        1815,
+        3011
+       ],
+       [
+        1820,
+        3006
+       ],
+       [
+        1825,
+        3022
+       ],
+       [
+        1830,
+        3038
+       ],
+       [
+        1835,
+        3360
+       ],
+       [
+        1840,
+        3623
+       ],
+       [
+        1845,
+        3515
+       ],
+       [
+        1850,
+        3779
+       ],
+       [
+        1855,
+        3824
+       ],
+       [
+        1860,
+        3840
+       ],
+       [
+        1865,
+        4117
+       ],
+       [
+        1870,
+        4422
+       ],
+       [
+        1875,
+        4584
+       ],
+       [
+        1880,
+        4666
+       ],
+       [
+        1885,
+        5137
+       ],
+       [
+        1890,
+        5078
+       ],
+       [
+        1895,
+        5212
+       ],
+       [
+        1900,
+        5306
+       ],
+       [
+        1905,
+        5735
+       ],
+       [
+        1910,
+        6030
+       ],
+       [
+        1913,
+        6454
+       ]
+      ]
+     },
+     {
+      "name": "France",
+      "color": "#6b7fd6",
+      "data": [
+       [
+        1700,
+        1758
+       ],
+       [
+        1705,
+        1849
+       ],
+       [
+        1710,
+        1504
+       ],
+       [
+        1715,
+        1932
+       ],
+       [
+        1720,
+        1859
+       ],
+       [
+        1725,
+        1773
+       ],
+       [
+        1730,
+        1885
+       ],
+       [
+        1735,
+        1898
+       ],
+       [
+        1740,
+        1667
+       ],
+       [
+        1745,
+        1925
+       ],
+       [
+        1750,
+        1743
+       ],
+       [
+        1755,
+        1941
+       ],
+       [
+        1760,
+        1843
+       ],
+       [
+        1765,
+        1832
+       ],
+       [
+        1770,
+        1578
+       ],
+       [
+        1775,
+        1745
+       ],
+       [
+        1780,
+        1979
+       ],
+       [
+        1785,
+        1890
+       ],
+       [
+        1790,
+        1764
+       ],
+       [
+        1795,
+        1598
+       ],
+       [
+        1800,
+        1660
+       ],
+       [
+        1805,
+        1892
+       ],
+       [
+        1810,
+        1917
+       ],
+       [
+        1815,
+        1786
+       ],
+       [
+        1820,
+        1809
+       ],
+       [
+        1825,
+        1898
+       ],
+       [
+        1830,
+        1898
+       ],
+       [
+        1835,
+        2124
+       ],
+       [
+        1840,
+        2276
+       ],
+       [
+        1845,
+        2359
+       ],
+       [
+        1850,
+        2545
+       ],
+       [
+        1855,
+        2578
+       ],
+       [
+        1860,
+        3016
+       ],
+       [
+        1865,
+        3067
+       ],
+       [
+        1870,
+        2990
+       ],
+       [
+        1875,
+        3537
+       ],
+       [
+        1880,
+        3379
+       ],
+       [
+        1885,
+        3518
+       ],
+       [
+        1890,
+        3787
+       ],
+       [
+        1895,
+        4095
+       ],
+       [
+        1900,
+        4584
+       ],
+       [
+        1905,
+        4613
+       ],
+       [
+        1910,
+        4726
+       ],
+       [
+        1913,
+        5555
+       ]
+      ]
+     },
+     {
+      "name": "China",
+      "color": "#b5523b",
+      "data": [
+       [
+        1700,
+        1543
+       ],
+       [
+        1710,
+        1406
+       ],
+       [
+        1720,
+        1312
+       ],
+       [
+        1724,
+        1170
+       ],
+       [
+        1730,
+        1234
+       ],
+       [
+        1740,
+        1158
+       ],
+       [
+        1750,
+        1061
+       ],
+       [
+        1760,
+        1022
+       ],
+       [
+        1766,
+        991
+       ],
+       [
+        1770,
+        998
+       ],
+       [
+        1780,
+        981
+       ],
+       [
+        1790,
+        955
+       ],
+       [
+        1800,
+        926
+       ],
+       [
+        1810,
+        901
+       ],
+       [
+        1820,
+        882
+       ],
+       [
+        1830,
+        846
+       ],
+       [
+        1840,
+        849
+       ],
+       [
+        1850,
+        858
+       ],
+       [
+        1870,
+        945
+       ],
+       [
+        1887,
+        912
+       ],
+       [
+        1890,
+        964
+       ],
+       [
+        1900,
+        972
+       ],
+       [
+        1911,
+        905
+       ],
+       [
+        1913,
+        985
+       ]
+      ]
+     }
+    ],
+    "mark": [
+     1760,
+     1840
+    ],
+    "note": "Maddison Project estimates via Our World in Data. China has few data points before 1850, so its line is joined across gaps."
+   }
+  },
+  {
+   "id": "bg-why",
+   "section": 0,
+   "title": "Why Britain first? Still debated",
+   "body": "Historians still argue about this, and most think several causes worked together. The main candidates: high wages and cheap coal made labour-saving machines pay in Britain first (Robert Allen); after 1688, Parliament's limits on the Crown made property and lending safer (North and Weingast); Atlantic trade, colonies and slavery supplied cotton, markets and capital, with coal and colonies setting Britain apart from China's richest regions (Kenneth Pomeranz); a culture of practical science and tinkering spread know-how (Joel Mokyr); and farming had become productive enough to feed workers who left the land.",
+   "quote": "We argue that the new institutions allowed the government to commit credibly to upholding property rights. Their success was remarkable, as the evidence from capital markets shows.",
+   "source": "North & Weingast (1989), Journal of Economic History 49(4)",
+   "url": "https://ideas.repec.org/a/cup/jechis/v49y1989i04p803-832_00.html",
+   "read": "Only North & Weingast's abstract is checked. The other theories are summarised from general knowledge: their publishers' pages blocked us, so treat them as unchecked.",
+   "extra": {
+    "label": "Allen (2011), Why the industrial revolution was British",
+    "url": "https://doi.org/10.1111/j.1468-0289.2010.00532.x"
+   },
+   "q": {
+    "prompt": "Do historians agree on one main reason Britain industrialised first?",
+    "options": [
+     "Yes: coal",
+     "Yes: the empire",
+     "No: several explanations are still debated",
+     "Yes: Parliament after 1688"
+    ],
+    "answer": 2
+   }
+  },
+  {
+   "id": "bg-land",
+   "section": 0,
+   "title": "The countryside: land enclosed, labourers on wages",
+   "body": "Unlike most of Europe, early 19th-century England had almost no class of small peasant landholders. Enclosure, the fencing and dividing of common land among larger landowners, left farm workers with nowhere to graze an animal or grow food, so they depended entirely on wages. Historians disagree on how much this caused the 1830 riots: the heavily enclosed Midlands stayed almost quiet, perhaps because the potteries, coal and iron there offered other work.",
+   "quote": "Between 1770 and 1830, about 6 million acres of common land were enclosed.",
+   "source": "Swing Riots (Wikipedia, citing the Hammonds, Mingay and Richards)",
+   "url": "https://en.wikipedia.org/wiki/Swing_Riots",
+   "read": "Wikipedia, checked 2 Dec. A general source, not a study: worth a spot check.",
+   "q": {
+    "prompt": "Why might the heavily enclosed Midlands have stayed quiet in 1830?",
+    "options": [
+     "The army was stationed there",
+     "Industry there offered other work",
+     "There were no machines anywhere",
+     "Wages were set by law"
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "bg-swing",
+   "section": 0,
+   "title": "Captain Swing and the flail",
+   "body": "Threshing grain by hand, beating it with a flail, gave labourers work through the winter. Threatening letters during the 1830 riots were signed 'Captain Swing', probably after the flail's swinging stick. The rioters didn't only break machines: they also protested low wages and tithes (payments to the Church), and attacked workhouses and tithe barns.",
+   "quote": "According to a Kent journalist, 'Swing' was a reference to the swinging stick of the flail used in hand threshing.",
+   "source": "Swing Riots (Wikipedia, citing Campbell-Johnson 2012)",
+   "url": "https://en.wikipedia.org/wiki/Swing_Riots",
+   "read": "Wikipedia, checked 2 Dec. A general source, not a study: worth a spot check.",
+   "q": {
+    "prompt": "Besides threshing machines, what else did the Swing rioters target?",
+    "options": [
+     "Railways",
+     "Low wages, tithes and workhouses",
+     "Factories in Manchester",
+     "Nothing else"
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "bg-poor",
+   "section": 0,
+   "title": "Poor relief topped up wages",
+   "body": "Since the 1600s each parish had looked after its own poor. From 1795, many southern parishes followed the 'Speenhamland' approach: if a family's wages fell below a level set by the price of bread and the number of children, the parish made up the difference. Critics said it held wages down; later historians (Block and Somers) argue the harm was overstated and practice varied by parish. The 1834 Poor Law ended topping up the wages of full-time workers, at least on paper.",
+   "quote": "Families were paid extra to top up wages to a set level according to a table.",
+   "source": "Speenhamland system (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Speenhamland_system",
+   "read": "Wikipedia, checked 2 Dec. A general source, not a study: worth a spot check. Block & Somers is checked in our source log.",
+   "extra": {
+    "label": "Block & Somers (2003)",
+    "url": "https://ideas.repec.org/a/sae/polsoc/v31y2003i2p283-323.html"
+   },
+   "q": {
+    "prompt": "Under the Speenhamland approach, what set the level wages were topped up to?",
+    "options": [
+     "A national minimum wage",
+     "The price of bread and family size",
+     "The farmer's profits",
+     "The number of machines in the parish"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "timeline",
+    "items": [
+     [
+      "1600s",
+      "Each parish must look after its own poor"
+     ],
+     [
+      "1795",
+      "Speenhamland: many southern parishes top up low wages, by bread price and family size"
+     ],
+     [
+      "1830",
+      "Swing riots"
+     ],
+     [
+      "1834",
+      "New Poor Law ends topping up full-time workers' wages, at least on paper"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bg-vote",
+   "section": 0,
+   "title": "The old voting system",
+   "body": "Before 1832 only about 344,000 men in England could vote, and they voted out loud in public, which made bribery and intimidation easy. Seats hadn't been redrawn for centuries: Old Sarum, abandoned since the Middle Ages, still elected two MPs, while new industrial towns like Manchester had none. Redrawing those seats and widening the vote is what the Reform Bill was about.",
+   "quote": "The town of Old Sarum, which contains not three houses, sends two members; and the town of Manchester, which contains upwards of sixty thousand souls, is not admitted to send any. Is there any principle in these things?",
+   "source": "Thomas Paine, Rights of Man (1791), quoted in Rotten and pocket boroughs (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rotten_and_pocket_boroughs",
+   "read": "Wikipedia, checked 2 Dec. A general source, not a study: worth a spot check. The 344,000 voters is from Aidt & Franck's abstract.",
+   "q": {
+    "prompt": "Before 1832, which place had more MPs?",
+    "options": [
+     "Manchester, with over 60,000 people",
+     "Old Sarum, with almost no houses",
+     "They had the same",
+     "Neither had any"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "MPs elected before 1832",
+    "bars": [
+     [
+      "Old Sarum (abandoned since the Middle Ages)",
+      2,
+      "2 MPs",
+      "#b5523b"
+     ],
+     [
+      "Manchester (a new industrial town)",
+      0,
+      "0 MPs",
+      "#c9962c"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lud-who",
+   "title": "Who the Luddites were",
+   "figure": "1811–16",
+   "figureLabel": "years of the Luddite disturbances, starting in Arnold, Nottinghamshire, on 11 March 1811",
+   "body": "The Luddites were textile workers in the English Midlands and North who broke machines in organised night raids. There were three main groups: framework knitters in Nottinghamshire, Leicestershire and Derbyshire, who made stockings and lace on hand-worked knitting machines called stocking frames, often rented and kept at home; croppers in the West Riding of Yorkshire, who finished woollen cloth by hand; and cotton weavers in Lancashire. Most of them worked with machines every day. The knitters and weavers mostly attacked particular employers and how machines were used; the croppers came closest to fighting the machine itself (see their card).",
+   "quote": "not opposed to the use of machines per se",
+   "source": "Wikipedia, 'Luddite'",
+   "url": "https://en.wikipedia.org/wiki/Luddite",
+   "read": "Wikipedia, read in full. A starting point: check its claims against the historians' work before relying on them.",
+   "q": {
+    "prompt": "Where did the Luddite disturbances begin?",
+    "options": [
+     "Lancashire",
+     "Nottinghamshire",
+     "Yorkshire",
+     "London"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-ludd",
+   "title": "Ned Ludd: a legend, not a leader",
+   "figure": "'General Ludd'",
+   "figureLabel": "the made-up leader who signed the threatening letters",
+   "body": "The movement took its name from 'Ned Ludd', also called General or King Ludd, a legendary figure said to live in Sherwood Forest, like Robin Hood. Historians treat him as invented. Letters to mill owners and officials were signed in his name, which protected the real writers and made a scattered movement sound like an army. In 1830 farm labourers did the same: their threatening letters were signed 'Captain Swing', a name invented for the Swing riots (later in this deck).",
+   "quote": "a mythical figure who lived in Sherwood Forest",
+   "source": "The National Archives, 'Why did the Luddites protest?' (classroom resource)",
+   "url": "https://cdn.nationalarchives.gov.uk/documents/why-did-the-luddites-protest.pdf",
+   "read": "Introduction read; the original documents in the pack not yet read.",
+   "q": {
+    "prompt": "Who was Ned Ludd?",
+    "options": [
+     "A Nottingham stockinger hanged in 1812",
+     "A made-up leader whose name signed the letters",
+     "A magistrate who hunted the Luddites",
+     "The inventor of the stocking frame"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-crisis",
+   "title": "Why 1811–12 was so hard",
+   "figure": "2",
+   "figureLabel": "poor harvests in a row (1810 and 1811), during a trade slump",
+   "body": "Britain was at war with Napoleon. The Orders in Council, Britain's blockade of ports under French control, choked trade, and in reply the United States closed its ports to British ships in 1809, cutting off a big market for Lancashire cotton and Yorkshire wool. As trade fell, a speculative boom collapsed and unemployment rose. Then the 1810 and 1811 harvests both failed, so bread got dearer just as work dried up. The historian Adrian Randall's point: none of this made Luddism inevitable, but it made a fight over machines spill into riot.",
+   "quote": "the price of food rose inexorably",
+   "source": "Randall (2006)",
+   "url": "https://www.sfu.ca/~poitras/Randall_Luddites_06.pdf",
+   "read": "Randall, 'Engines of Mischief: The Luddite Disturbances of 1811–12', in Riotous Assemblies (OUP 2006). Relevant passages read from the full chapter.",
+   "q": {
+    "prompt": "Which of these was NOT part of the 1811–12 squeeze?",
+    "options": [
+     "A trade blockade during the war",
+     "Two poor harvests",
+     "A cholera epidemic",
+     "Rising unemployment"
+    ],
+    "answer": 2
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-knitters",
+   "title": "The knitters: a fight over cheap goods, not new machines",
+   "figure": "Not new",
+   "figureLabel": "the frames broken in Nottinghamshire were mostly old machines",
+   "body": "Framework knitters worked at home on stocking frames rented from hosiers, the merchants who supplied the yarn, rented out the frames and paid by the piece (a 'piece rate' per stocking made). The knitters' quarrel was with hosiers who used wide frames to make 'cut-ups', cheap stockings cut from wide cloth and sewn, often by unapprenticed lads called 'colts', which undercut prices and quality. Frame-breaking began in March 1811; hosiers promised to pay the 'old prices', but the deal fell apart that autumn because it couldn't be enforced across the trade. From November 1811 the knitters broke the frames of employers who broke the trade's rules. Most frames broken were old machines, though one local paper called some 'of a new construction'.",
+   "quote": "not for being upon any new construction",
+   "source": "Nottingham Review, December 1811, quoted in Randall (2006)",
+   "url": "https://www.sfu.ca/~poitras/Randall_Luddites_06.pdf",
+   "read": "Randall, 'Engines of Mischief' (OUP 2006), read in full (pp. 271–302); appraised A for events, B for interpretation.",
+   "q": {
+    "prompt": "Why did Nottinghamshire knitters break particular frames?",
+    "options": [
+     "The frames were a brand-new invention",
+     "Their owners used them to make cheap goods that undercut the trade",
+     "The frames were too slow",
+     "The government ordered it"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-croppers",
+   "title": "The croppers: man against machine",
+   "figure": "Whole trade",
+   "figureLabel": "what shearing frames threatened for Yorkshire's croppers",
+   "body": "In Yorkshire it was different. Croppers were skilled, well-paid men who finished woollen cloth by raising the nap and shearing it smooth with huge hand shears. Two machines could do this with far fewer hands: the gig mill, which raised the nap, and the shearing frame, which cut it. The croppers had lost the legal fight when the old laws regulating their trade were repealed in 1809. Now they attacked the mills that housed the machines, with hammers they nicknamed 'Enoch' after the maker Enoch Taylor: 'Enoch made them, and Enoch shall break them.'",
+   "quote": "Here the conflict was much more directly that of man versus machine.",
+   "source": "Randall (2006)",
+   "url": "https://www.sfu.ca/~poitras/Randall_Luddites_06.pdf",
+   "read": "Randall, 'Engines of Mischief: The Luddite Disturbances of 1811–12', in Riotous Assemblies (OUP 2006). Relevant passages read from the full chapter.",
+   "q": {
+    "prompt": "Which group was fighting the machine itself rather than how it was used?",
+    "options": [
+     "Nottinghamshire knitters",
+     "Yorkshire croppers",
+     "London tailors",
+     "Kent farm labourers"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-weavers",
+   "title": "The Lancashire weavers and the power loom",
+   "figure": "1812",
+   "figureLabel": "clashes with troops at Burton's mill in Middleton and at Westhoughton mill",
+   "body": "In Lancashire, hand-loom weavers faced the steam-powered loom, which threatened their wages. Here the protest ran together with food riots and political demands, and it met armed force: troops and mill guards fired on the crowd at Burton's mill in Middleton, and Westhoughton mill was burned. Hand-loom weaving went on declining for decades afterwards, with another wave of power-loom breaking in 1826.",
+   "quote": "steam-powered looms threatening wages in the cotton trade",
+   "source": "Wikipedia, 'Luddite'",
+   "url": "https://en.wikipedia.org/wiki/Luddite",
+   "read": "Wikipedia, read in full; the 1826 power-loom riots from Hobsbawm (1952).",
+   "q": {
+    "prompt": "What did the Lancashire weavers mainly oppose?",
+    "options": [
+     "Steam-powered looms",
+     "Threshing machines",
+     "Stocking frames",
+     "Railways"
+    ],
+    "answer": 0
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-bargain",
+   "title": "'Collective bargaining by riot'",
+   "figure": "1718",
+   "figureLabel": "earliest example Hobsbawm gives of weavers threatening employers' houses to win terms",
+   "body": "The historian Eric Hobsbawm's famous argument (1952): machine-breaking was an old, ordinary tool of workers who had no unions or votes. In the West of England cloth trade, clothiers, the merchants who put out work to weavers, complained to Parliament as early as 1718 that weavers threatened to pull down their houses unless they agreed to the weavers' terms. On this view the Luddites weren't against progress; breaking property was a way to force employers to bargain, and Hobsbawm thought it at least as effective as anything else such workers had, which, he admitted, 'is not to claim much'. The historian Matthew Roberts disagrees in part: in the knitting villages, he argues, Luddism was rougher than this picture (arson, armed robbery, attempted murders) and was not trade unionism by other means.",
+   "quote": "collective bargaining by riot",
+   "source": "Hobsbawm, 'The Machine Breakers', Past & Present 1 (1952)",
+   "url": "https://libcom.org/article/machine-breakers-eric-hobsbawm",
+   "read": "Hobsbawm: full text (libcom, 1964 reprint), graded B for the tactic, C for its effectiveness. Roberts: accepted manuscript (Social History 2017), main sections read, graded B.",
+   "q": {
+    "prompt": "What did Hobsbawm mean by 'collective bargaining by riot'?",
+    "options": [
+     "Workers rioted because they hated technology",
+     "Breaking property was a way to force employers to negotiate",
+     "Riots were organised by employers",
+     "Unions organised the riots"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-violence",
+   "title": "It turned deadly in Yorkshire",
+   "figure": "3",
+   "figureLabel": "men hanged for the murder of the mill owner William Horsfall",
+   "body": "In 1812 Luddites attacked William Cartwright's mill at Rawfolds in Yorkshire, which was defended, and lost men. Soon after, four Luddites led by George Mellor ambushed and killed William Horsfall, a mill owner who had said he would ride up to his saddle in Luddite blood. One turned informant; the other three were hanged. Killings like this were rare: the historian Jeff Horn counts only two people killed by Luddite and Swing protesters combined.",
+   "quote": "Ride up to his saddle in Luddite blood",
+   "source": "Wikipedia, 'Luddite' (Horsfall's words as reported)",
+   "url": "https://en.wikipedia.org/wiki/Luddite",
+   "read": "Wikipedia, read in full. A starting point: check its claims against the historians' work before relying on them. The count of two victims is from Horn (2005), read in full.",
+   "q": {
+    "prompt": "Roughly how many people did Luddite and Swing protesters kill between them, according to Horn?",
+    "options": [
+     "Two",
+     "About 50",
+     "Several hundred",
+     "None"
+    ],
+    "answer": 0
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-act",
+   "title": "Parliament made frame-breaking a hanging offence",
+   "figure": "Death",
+   "figureLabel": "the penalty for breaking a stocking frame under the 1812 Act (before, 7–14 years' transportation to a penal colony)",
+   "body": "The government introduced the Frame Work Bill on 14 February 1812, and it became law on 20 March. It made breaking a stocking frame a capital crime, replacing a 1788 law that punished it with transportation. The Act was temporary and was replaced in 1814, when transportation came back as the penalty. An odd detail: dozens of Luddites were hanged, but judges seem to have used older laws (on riot, arson, theft or murder) rather than this Act.",
+   "quote": "a capital felony",
+   "source": "Wikipedia, 'Destruction of Stocking Frames, etc. Act 1812'; date from Horn (2005)",
+   "url": "https://en.wikipedia.org/wiki/Destruction_of_Stocking_Frames,_etc._Act_1812",
+   "read": "Wikipedia, read in full. A starting point: check its claims against the historians' work before relying on them.",
+   "q": {
+    "prompt": "What did the 1812 Frame Breaking Act do?",
+    "options": [
+     "Banned stocking frames",
+     "Made breaking frames punishable by death",
+     "Raised knitters' wages",
+     "Gave workers the vote"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-byron",
+   "title": "Byron's first speech: against hanging the knitters",
+   "figure": "27 Feb 1812",
+   "figureLabel": "Lord Byron's maiden speech in the House of Lords",
+   "body": "Between the bill's introduction and its passing, the young poet Lord Byron, a Nottinghamshire landowner, used his first speech in the House of Lords (27 February 1812) to attack it. He said the knitters broke frames only when the frames had made them unable to earn their bread, that the cheap work was inferior anyway, and that more hangings would not fix hunger. He lost: the bill became law on 20 March.",
+   "quote": "Will you erect a gibbet in every field and hang up men like scarecrows?",
+   "source": "Hansard, House of Lords, 27 February 1812",
+   "url": "https://api.parliament.uk/historic-hansard/lords/1812/feb/27/frame-work-bill",
+   "read": "Primary source, full speech read.",
+   "q": {
+    "prompt": "What did Byron argue in his speech?",
+    "options": [
+     "The Luddites should be hanged faster",
+     "Hanging starving workers would not solve the problem",
+     "Frames should be banned",
+     "The army should take over the mills"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-troops",
+   "title": "More troops than Wellington took to Portugal",
+   "figure": "12,000",
+   "figureLabel": "troops deployed against the Luddites in 1812; Wellington began the Peninsular War with under 10,000",
+   "body": "Britain was fighting Napoleon, yet in 1812 it sent about 12,000 troops to the textile districts (Hobsbawm's figure); the historian Adrian Randall counts roughly 13,000 regular soldiers under three generals by May 1812, with local militia on top, perhaps 35,000 in all. For scale, Horn notes that the Duke of Wellington began his campaign in Portugal in 1808 with under 10,000 men. The state also used spies and informers. Horn says the scale of repression should astonish even historians who think of early 19th-century Britain as a state that left things alone.",
+   "quote": "deployed 12,000 troops to eradicate Luddism in 1812",
+   "source": "Horn, 'Machine-breaking in England and France during the Age of Revolution', Labour/Le Travail 55 (2005)",
+   "url": "https://historycooperative.org/journal/machine-breaking-in-england-and-france-during-the-age-of-revolution/",
+   "read": "Horn (2005) and Randall (2006, p. 282 area) read in full; Hobsbawm (1952) for the 12,000.",
+   "q": {
+    "prompt": "How did the troops sent against the Luddites compare with Wellington's army in Portugal in 1808?",
+    "options": [
+     "Much smaller",
+     "About a tenth",
+     "Larger",
+     "The same men"
+    ],
+    "answer": 2
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-york",
+   "title": "Show trials and hangings",
+   "figure": "about 27",
+   "figureLabel": "Luddites and rioters hanged at the 1812–13 special trials (Lancaster 8, Chester 2, York 17)",
+   "body": "In January 1813 the government put over 60 men on trial at York after the Rawfolds attack and the Horsfall murder. Many cases collapsed and 30 men were acquitted; those convicted were hanged or transported. The trials were meant to deter, and they did: Yorkshire Luddism ended. In all, about 27 were hanged at the three special trials of 1812–13: 8 at Lancaster and 2 at Chester in June 1812, 17 at York in January 1813. Some of them were food rioters, not machine-breakers. Horn says 'more than thirty'. Seven more men were hanged in 1816–17 for the attack on Heathcote's lace mill at Loughborough. Wikipedia's 60 to 70 has no scholarly source.",
+   "quote": "hanged more than thirty Luddites in 1812–13",
+   "source": "Horn (2005); Wikipedia, 'Luddite' for the York trial",
+   "url": "https://historycooperative.org/journal/machine-breaking-in-england-and-france-during-the-age-of-revolution/",
+   "read": "York count well attested; overall count from Poitras (2020, Journal for the Study of Radicalism), read only as a JSTOR Daily summary, plus contemporary newspaper extracts for Chester and Lancaster.",
+   "q": {
+    "prompt": "What was the main purpose of the York trials of January 1813?",
+    "options": [
+     "To hear the workers' grievances",
+     "To deter others with exemplary sentences",
+     "To try the mill owners",
+     "To reform the law"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-end",
+   "title": "How it ended",
+   "figure": "16 June 1812",
+   "figureLabel": "Britain announced it would suspend the Orders in Council, reopening trade",
+   "body": "Luddism faded for several reasons at once: hangings and troops; the suspension of the Orders in Council in June 1812, which let trade recover; and better harvests. Flare-ups followed: in 1816 Luddites smashed the lace-making machines of John Heathcote, an inventor and factory owner, at Loughborough. In 1817 an unemployed stockinger, Jeremiah Brandreth, led the Pentrich rising, a march on Nottingham with pikes and a few guns, and its leaders were executed. The historian E. P. Thompson saw it as a bridge from Luddism to later radical politics, though other historians doubt the link, and a government spy helped steer it. The knitters won some short-lived price deals in 1811, but their bill to regulate the trade was thrown out by the Lords in July 1812, the big Yorkshire mills kept their shearing frames, and the Lancashire weavers won nothing on power looms.",
+   "quote": "a general uprising unrelated to machinery",
+   "source": "Wikipedia, 'Luddite' and 'Orders in Council (1807)'",
+   "url": "https://en.wikipedia.org/wiki/Luddite",
+   "read": "Randall (2006) pp. 277–291, read in full; Pentrich from Wikipedia (Thompson's view taken from it, not from Thompson).",
+   "q": {
+    "prompt": "Which of these helped end the Luddite disturbances?",
+    "options": [
+     "Workers won higher wages",
+     "Trade recovered after the Orders in Council were suspended",
+     "Machines were banned",
+     "The Luddites won seats in Parliament"
+    ],
+    "answer": 1
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-france",
+   "title": "In France, fear of riots slowed the machines",
+   "figure": "Hundreds",
+   "figureLabel": "spinning jennies and carding machines wrecked around Rouen in July 1789",
+   "body": "Horn compares England with France. During the French Revolution, crowds near Rouen wrecked hundreds of spinning jennies and carding machines in July 1789, and five rioters were killed. At Troyes, the mayor was murdered after being accused of favouring machines. Horn argues that French authorities, weaker and warier of the crowd, backed off, and that entrepreneurs' fear of riots held back mechanisation there. The English state, by contrast, defended the machines with troops and the gallows.",
+   "quote": "hundreds of spinning jennies and a number of recently-constructed carding machines were wrecked",
+   "source": "Horn (2005)",
+   "url": "https://historycooperative.org/journal/machine-breaking-in-england-and-france-during-the-age-of-revolution/",
+   "read": "Full text read. Horn calls his argument provisional and gives no figures on mechanisation.",
+   "q": {
+    "prompt": "According to Horn, how did France differ from England?",
+    "options": [
+     "France had no machine-breaking",
+     "The French state protected machines more harshly",
+     "Fear of riots held back machines more in France",
+     "France hanged more machine-breakers"
+    ],
+    "answer": 2
+   },
+   "section": 1
+  },
+  {
+   "id": "lud-ai",
+   "title": "Back to AI: what the Luddites suggest",
+   "figure": "3 groups",
+   "figureLabel": "three trades, three different fights: over cheap goods, over a machine, over pay",
+   "body": "'Luddite' now means someone who fears technology, but the knitters were fighting over how machines were used and who set wages and standards. The croppers and the Lancashire weavers faced machines that threatened their trades outright, and they lost. None of them could vote, and trade unions were illegal under the Combination Acts of 1799–1800 (repealed 1824), though the croppers and weavers were well organised anyway. Breaking property to force employers to bargain was an old tactic, recorded as early as 1718. What was new in 1812 was that employers and the state stopped bargaining and answered with troops and the gallows. Today's workers have votes, unions and courts, so the closer modern echo may be bargaining: in 2023 Hollywood's screenwriters struck for nearly five months and won rules that AI can't write or rewrite scripts in their place. Where the analogy breaks: AI is not one machine in one trade and one region.",
+   "quote": "",
+   "source": "Our synthesis from the cards above",
+   "url": "https://en.wikipedia.org/wiki/Luddite",
+   "read": "Interpretation. Randall (2006, p. 295) on organisation despite the ban; Hobsbawm (1952) on the older tactic. The 2023 writers' strike is general knowledge, not yet in the source log.",
+   "q": {
+    "prompt": "Why might today's workers resist AI differently from the Luddites?",
+    "options": [
+     "They have votes, unions and courts",
+     "Machines are harder to break",
+     "AI doesn't affect jobs",
+     "They are better paid"
+    ],
+    "answer": 0
+   },
+   "section": 1
+  },
+  {
+   "id": "pause",
+   "section": 2,
+   "title": "Output outran wages, but by how much is disputed",
+   "figure": "+46% vs +12%",
+   "figureLabel": "output per worker vs real wages, Britain 1780–1840",
+   "body": "On Robert Allen's figures, Britain's output per worker rose 46% between 1780 and 1840 while workers' real wages rose only 12%. Economists call it Engels' pause, after Friedrich Engels, who wrote about Manchester's poor in the 1840s. Nicholas Crafts (2020) redid the sums with newer national accounts. By 1820 he finds output per worker up about 16% and real earnings up about 12% since 1770, and labour's share of income not falling. So the pause was real but \"shorter and shallower\": it looks more like slow growth for everyone than gains captured by owners. Which deflator you use drives much of the gap.",
+   "quote": "In the first half of the 19th century, the real wage stagnated while output per worker expanded.",
+   "source": "Allen (2009), Explorations in Economic History 46(4)",
+   "url": "https://econpapers.repec.org/RePEc:eee:exehis:v:46:y:2009:i:4:p:418-435",
+   "read": "Allen and Crafts both read in full (4 Dec). The 46% and 12% are Allen's (p. 2); the 16% and 12% are Crafts' (2020, Warwick WP 1268).",
+   "extra": {
+    "label": "Crafts' revision (2020)",
+    "url": "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2020/twerp_1268_-_crafts.pdf"
+   },
+   "q": {
+    "prompt": "What did Crafts' 2020 re-estimate do to Engels' pause?",
+    "options": [
+     "Doubled the gap",
+     "Made it shorter and shallower",
+     "Showed wages fell",
+     "Confirmed Allen exactly"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Growth in output per worker vs real wages, Britain, %: two estimates",
+    "bars": [
+     [
+      "Output per worker, 1780–1840 (Allen)",
+      46,
+      "+46%",
+      "#3a9a70"
+     ],
+     [
+      "Real wages, 1780–1840 (Allen)",
+      12,
+      "+12%",
+      "#c9962c"
+     ],
+     [
+      "Output per worker, 1770–1820 (Crafts)",
+      15.9,
+      "+16%",
+      "#3a9a70"
+     ],
+     [
+      "Real earnings, 1770–1820 (Crafts)",
+      11.6,
+      "+12%",
+      "#c9962c"
+     ]
+    ]
+   },
+   "grade": "C (Allen); Crafts 2020 read in full"
+  },
+  {
+   "id": "pausecompare",
+   "section": 2,
+   "title": "How big was the gap, compared with others?",
+   "body": "Growth per year in output per worker against workers' pay. After the pause, British wages grew faster than output for sixty years. The US moved in step after the war, then pulled apart from 1979. Since 2019 the US gap looks wider per year than Engels' pause, but be careful: the measures differ between periods (output per worker or per hour; a real-wage index, median pay or typical compensation), so compare the size of each gap, not the exact figures. Crafts (2020) finds the British gap smaller with newer data. The US 1979–2019 gap shrinks with other price measures. And US median pay jumped in 2020 because lower-paid workers lost their jobs, which flatters comparisons that start in 2019.",
+   "source": "Allen (2009), Engels' Pause, for both British periods",
+   "url": "https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf",
+   "read": "British 1840–1900 and US figures from search summaries, not yet checked in full text. US 2019–2026: BLS output per hour and median real weekly earnings via FRED, Q4 2019 to Q3 2026 (from the monitor's data).",
+   "extra": {
+    "label": "EPI productivity–pay gap (US 1948–2019)",
+    "url": "https://www.epi.org/productivity-pay-gap/"
+   },
+   "q": {
+    "prompt": "What happened to British wages after Engels' pause, 1840–1900?",
+    "options": [
+     "They kept stalling",
+     "They grew faster than output",
+     "They fell",
+     "They grew, but only half as fast as output"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "pairs",
+    "title": "Growth per year, %",
+    "keys": [
+     [
+      "output per worker",
+      "#3a9a70"
+     ],
+     [
+      "pay",
+      "#c9962c"
+     ]
+    ],
+    "rows": [
+     [
+      "Britain 1780–1840",
+      "Engels' pause",
+      0.63,
+      0.19
+     ],
+     [
+      "Britain 1840–1900",
+      "Wages catch up",
+      1.08,
+      1.35
+     ],
+     [
+      "US 1948–1979",
+      "Post-war boom",
+      2.46,
+      2.1
+     ],
+     [
+      "US 1979–2019",
+      "The long gap",
+      1.18,
+      0.37
+     ],
+     [
+      "US 2019–2026",
+      "Now",
+      2.22,
+      0.32
+     ]
+    ]
+   }
+  },
+  {
+   "id": "machines",
+   "section": 2,
+   "title": "Machines linked to riots",
+   "figure": "26.1% vs 13.6%",
+   "figureLabel": "parishes with riots, with vs without threshing machines (2017 working paper)",
+   "body": "In the autumn of 1830 farm labourers across southern England smashed threshing machines, which took over winter work many of them depended on. These became known as the Swing riots. Caprettini and Voth mapped where the machines were. In the working paper's raw figures, riots were about twice as common where machines had arrived (26.1% vs 13.6%); the published summary gives 20% vs 13%, about one and a half times. Most parishes with machines still didn't riot, and some without them did. To separate the machines from other differences between parishes, they used soil type, which affected how many farmers took up the machines. That only works if soil had no other route to rioting, which is an assumption, not a proof. On that basis they conclude the machines were an important cause. Grade C: the instrumented estimate is many times larger than the plain comparison, and we haven't read the published version in full.",
+   "quote": "Newly collected data on threshing machine diffusion shows that labor-saving technology was associated with more riots. We instrument technology adoption with the share of heavy soils in a parish: IV estimates demonstrate that threshing machines were an important cause of unrest.",
+   "source": "Caprettini & Voth (2020), American Economic Review: Insights 2(3)",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20190385",
+   "read": "Quote from the published abstract on this page. The 26.1% vs 13.6% gap is from the 2017 working paper; the published summary gives 20% vs 13%.",
+   "q": {
+    "prompt": "How did the researchers check that the machines, and not something else about those parishes, drove the riots?",
+    "options": [
+     "They interviewed descendants",
+     "They used soil type, which affected how many farmers took up machines",
+     "They compared England with France",
+     "They counted newspaper reports"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Share of parishes with riots, %",
+    "bars": [
+     [
+      "With machines (working paper)",
+      26.1,
+      "26.1%",
+      "#b5523b"
+     ],
+     [
+      "Without machines (working paper)",
+      13.6,
+      "13.6%",
+      "#c9962c"
+     ],
+     [
+      "With machines (published)",
+      20,
+      "20%",
+      "#b5523b"
+     ],
+     [
+      "Without machines (published)",
+      13,
+      "13%",
+      "#c9962c"
+     ]
+    ],
+    "note": "Most parishes with machines still didn't riot."
+   },
+   "grade": "C (published version not read in full)"
+  },
+  {
+   "id": "moderators",
+   "section": 2,
+   "title": "Other work softened it; enclosure sharpened it",
+   "body": "The same machine didn't produce the same anger everywhere. Where there was other work nearby, there was less rioting. Where enclosure (fencing off common land that labourers had used) had already made people poorer, the machines set off more.",
+   "quote": "Where alternative employment opportunities softened the blow of new technology, there was less rioting. Conversely, where enclosures had impoverished workers, the effect of threshing machines on rioting was amplified.",
+   "source": "Caprettini & Voth (2020), American Economic Review: Insights 2(3)",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20190385",
+   "read": "Quote from the published abstract on this page.",
+   "q": {
+    "prompt": "Which parishes rioted less when the machines arrived?",
+    "options": [
+     "Those with other jobs nearby",
+     "Those with the most machines",
+     "Those furthest from London",
+     "Those where common land had been enclosed"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "id": "contagion",
+   "section": 2,
+   "title": "Riots spread through local news",
+   "figure": "×2.65",
+   "figureLabel": "how much contagion magnified the effect of local hardship",
+   "body": "Each parish learned of the riots at a different time, which let researchers trace how unrest spread. Their model finds local sources of information, not national ones, drove the spread, and that it multiplied the effect of local social and economic conditions on rioting by an estimated 2.65 times.",
+   "quote": "We find that local (rather than national) sources of information were central in driving contagion, and that this contagion magnified the impact that social and economic fundamentals had on riots by a factor of 2.65.",
+   "source": "Aidt, Leon & Satchell (2022), Journal of Politics 84(1)",
+   "url": "https://ideas.repec.org/p/cam/camdae/1751.html",
+   "read": "Quote from the abstract on this page.",
+   "q": {
+    "prompt": "What drove the spread of the Swing riots?",
+    "options": [
+     "National newspapers",
+     "Local sources of information",
+     "Organised trade unions",
+     "Government informants"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Effect of local hardship on rioting",
+    "bars": [
+     [
+      "Local hardship alone",
+      1,
+      "×1",
+      "#c9962c"
+     ],
+     [
+      "With news spreading locally",
+      2.65,
+      "×2.65",
+      "#b5523b"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "slowed",
+   "section": 2,
+   "title": "Adoption was slower near the uprising",
+   "figure": "20 years",
+   "figureLabel": "slower uptake of labour-saving machines near the uprising",
+   "body": "In the working paper, labour-saving technology spread more slowly in areas nearer the 1830–32 uprising, for twenty years afterwards. Why isn't settled: farmers may have feared arson, or kept labourers on to keep the peace. It's an association with distance, from the working paper only; we haven't checked whether it survives in the published version.",
+   "quote": "over the 20 years following the riots, adoption of labor saving technology slowed down in areas closer to the 1830-32 uprising",
+   "source": "Caprettini & Voth, CEPR working paper DP11800 (2017)",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20190385",
+   "read": "Quote from the full working paper (read 1 Dec). It is NOT on the linked page, which shows the published abstract.",
+   "q": {
+    "prompt": "Near the riots, what happened to the uptake of labour-saving machines over the next 20 years?",
+    "options": [
+     "It sped up",
+     "It slowed down",
+     "It stopped entirely",
+     "No change"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "timeline",
+    "items": [
+     [
+      "1830–32",
+      "The uprising"
+     ],
+     [
+      "Next 20 years",
+      "Labour-saving machines spread more slowly in areas nearer it (working paper only)"
+     ]
+    ]
+   },
+   "grade": "C"
+  },
+  {
+   "id": "weak",
+   "section": 2,
+   "title": "A finding that doesn't hold up well",
+   "body": "The 2017 working paper version also tested whether generous poor relief (welfare that each parish paid to its poor) weakened the link between machines and riots. The result is inconclusive. A p-value says how likely a result this strong would be to turn up by chance alone; under 0.05 is the usual standard, and these were 0.085 to 0.13. By our notes, only a small subset of parishes had the data.",
+   "quote": "",
+   "source": "Caprettini & Voth, CEPR working paper DP11800 (2017), Table 9",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20190385",
+   "read": "From our notes on the full working paper. No quote on the linked page.",
+   "q": {
+    "prompt": "How strong is the evidence that generous poor relief dampened the Swing riots?",
+    "options": [
+     "Strong",
+     "Weak: suggestive only",
+     "Disproved",
+     "Never tested"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "range",
+    "title": "p-values: lower means less likely to be chance",
+    "min": 0,
+    "max": 0.15,
+    "ticks": [
+     0,
+     0.05,
+     0.1,
+     0.15
+    ],
+    "ref": [
+     0.05,
+     "usual cut-off"
+    ],
+    "band": [
+     0.085,
+     0.13,
+     "these results"
+    ],
+    "color": "#c9962c"
+   },
+   "grade": "C"
+  },
+  {
+   "id": "oldpoor",
+   "section": 2,
+   "title": "Earlier, poor relief may have kept the peace",
+   "body": "A separate study of 39 English counties from 1650 to 1815 found that poor relief went with fewer food riots for over a century, fading in the early 1800s. Treat it as suggestive only: the main results group the counties into just three regions, so the statistics are thin, and the effect disappears once you allow for year-to-year shocks that hit everywhere at once. The \"faded\" part is weaker still.",
+   "quote": "the Old Poor Law reduced food riots in the late-17th century and through most of the 18th century, but this effect dissipated in the early 19th century when poor relief began to generate population growth.",
+   "source": "Greif & Iyigun (2013), IZA Discussion Paper 7398",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp7398.html",
+   "read": "Quote from the abstract on this page; full paper read 1 Dec and graded 4 Dec (C; D for the fading).",
+   "q": {
+    "prompt": "When did the Old Poor Law's calming effect on food riots fade?",
+    "options": [
+     "In the late 1600s",
+     "In the early 1800s",
+     "After 1900",
+     "It never faded"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "timeline",
+    "items": [
+     [
+      "1650",
+      "Study period starts (39 English counties)"
+     ],
+     [
+      "1650 to late 1700s",
+      "More poor relief, fewer food riots"
+     ],
+     [
+      "Early 1800s",
+      "The effect fades as relief also pushes up population growth"
+     ],
+     [
+      "1815",
+      "Study period ends"
+     ]
+    ]
+   },
+   "grade": "C (D for \"the effect faded\")"
+  },
+  {
+   "id": "voters",
+   "section": 3,
+   "title": "Riots changed how voters voted",
+   "figure": "10 km",
+   "figureLabel": "radius around each of 244 English constituencies",
+   "body": "The Reform Bill proposed redrawing Parliament's seats and widening the vote. Before 1832 only about 344,000 men could vote, a small minority. Aidt and Franck mapped every Swing riot and counted how many happened within 10 km of each English constituency. Voters who had seen the riots up close swung towards candidates who backed reform in the 1831 election.",
+   "quote": "We geo‐reference the so‐called Swing riots, which occurred between the 1830 and 1831 parliamentary elections, and compute the number of these riots that happened within a 10 km radius of the 244 English constituencies. [...] We find that the Swing riots induced voters to vote for pro‐reform politicians after experiencing first‐hand the violence of the riots.",
+   "source": "Aidt & Franck (2015), Econometrica 83",
+   "url": "https://ideas.repec.org/a/wly/emetrp/v83y2015ip505-547.html",
+   "read": "Quote from the abstract on this page; we read the full paper on 1 Dec.",
+   "q": {
+    "prompt": "Which way did voters near the riots swing in 1831?",
+    "options": [
+     "To pro-reform politicians",
+     "To politicians opposed to reform",
+     "To radicals who backed the rioters",
+     "They stayed home"
+    ],
+    "answer": 0
+   },
+   "grade": "B for the direction"
+  },
+  {
+   "id": "counter",
+   "section": 3,
+   "title": "Without the riots, no reform? Disputed",
+   "body": "In the full paper, Aidt and Franck estimate that without the riots the reformers would not have won their 1831 majority, and reform would likely have stalled. Treat this as the weakest part of the paper. Their causal estimate is about five times their plain one, which is a warning sign, and a 2024 re-analysis (Saiegh) argues the riots were not decisive. The safer claim is the direction: the riots moved voters towards reform. A 2024 re-analysis read in full (Saiegh) finds the riots added about 26 seats, too few to decide the bill, and a 2023 study finds riot-hit gentry pushed for more policing, not concession.",
+   "quote": "",
+   "source": "Aidt & Franck (2015), Econometrica 83",
+   "url": "https://ideas.repec.org/a/wly/emetrp/v83y2015ip505-547.html",
+   "read": "From our notes on the full paper (1 Dec), graded 4 Dec: B for the direction, C for this counterfactual. Saiegh 2024 seen as an abstract only.",
+   "q": {
+    "prompt": "How solid is the claim that, without the Swing riots, reform would have stalled?",
+    "options": [
+     "Proven",
+     "Disputed: a model estimate that a 2024 re-analysis challenges",
+     "Never claimed",
+     "The riots blocked reform"
+    ],
+    "answer": 1
+   },
+   "grade": "D for this counterfactual (B for the direction: riots moved voters towards reform)"
+  },
+  {
+   "id": "mps",
+   "section": 3,
+   "title": "Inside Parliament, fear wasn't the only force",
+   "body": "A second study looked at how MPs voted on the bill in March 1831. Peaceful campaigning and public support mattered. So did self-interest: MPs whose counties would gain seats under the bill's redrawing. Unrest in towns swayed some MPs; unrest in the countryside didn't. Note the contrast: the rural Swing riots moved voters, but not MPs.",
+   "quote": "Peaceful agitation and mass-support for reform played an important role. Political expedience also motivated some members of Parliament to support the reform, especially if they were elected in constituencies located in counties that would gain seats. Violent unrest in urban but not in rural areas had some influence on the members of Parliament.",
+   "source": "Aidt & Franck (2019), Journal of Economic History",
+   "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/what-motivates-an-oligarchic-elite-to-democratize-evidence-from-the-roll-call-vote-on-the-great-reform-act-of-1832/3DC18D4F7B7BAB5A63FF832D1188D872",
+   "read": "Quote from the abstract on this page.",
+   "q": {
+    "prompt": "Which unrest swayed MPs' votes on the Reform Bill?",
+    "options": [
+     "Rural riots",
+     "Urban unrest",
+     "Neither",
+     "Both equally"
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "whogot",
+   "section": 3,
+   "title": "The rioters didn't get the vote",
+   "body": "The 1832 Act gave the vote to men in towns who paid £10 a year or more in rent, and to some better-off tenants and leaseholders in the countryside. The farm labourers who had rioted got nothing. Many rural working men waited until 1884, when the town rules were extended to the countryside. So the riots may have helped reform pass, but the people who gained weren't the rioters. By our notes, Aidt and Franck read 1832 as the elite winning over the middle classes; that reading is still one of our open hypotheses.",
+   "quote": "",
+   "source": "Reform Act 1832 and Representation of the People Act 1884 (Wikipedia summaries, citing the House of Commons Library)",
+   "url": "https://en.wikipedia.org/wiki/Reform_Act_1832",
+   "read": "General history checked against Wikipedia on 2 Dec; not yet in our source log. The reading of the elite's motive is from our notes on Aidt & Franck's full paper.",
+   "extra": {
+    "label": "Third Reform Act, 1884",
+    "url": "https://en.wikipedia.org/wiki/Representation_of_the_People_Act_1884"
+   },
+   "q": {
+    "prompt": "Who gained the vote in 1832?",
+    "options": [
+     "The farm labourers who rioted",
+     "Better-off men, like £10 householders in towns",
+     "All adult men",
+     "Women householders"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "timeline",
+    "items": [
+     [
+      "1830",
+      "Swing riots in southern England"
+     ],
+     [
+      "1831",
+      "Election swings to reformers"
+     ],
+     [
+      "1832",
+      "Reform Act: men in towns paying £10+ rent, some better-off rural tenants. Not the rioters"
+     ],
+     [
+      "1867",
+      "Second Reform Act: many working men in towns"
+     ],
+     [
+      "1884",
+      "Third Reform Act: the same rules reach the countryside, so many farm labourers finally vote"
+     ]
+    ],
+    "note": "1867 isn't in our source log yet: general history, worth a spot check."
+   }
+  },
+  {
+   "id": "nextdoor",
+   "section": 3,
+   "title": "A revolution next door made reform likelier",
+   "figure": "+75%",
+   "figureLabel": "higher odds of widening the vote after a revolution in a neighbouring country",
+   "body": "Looking across Europe from 1820 to 1938, Aidt and Jensen found that when a neighbouring country had a revolution, governments became more likely to widen suffrage (the right to vote). They call it consistent with the 'threat of revolution' idea: elites widen the vote to head off a revolution at home. War sometimes set off reform too.",
+   "quote": "Using two samples of European countries covering the period from 1820 to 1938, we find robust evidence which is consistent with the ‘threat of revolution hypothesis’. We also find some evidence that war triggered suffrage reform.",
+   "source": "Aidt & Jensen (2014), European Economic Review 72",
+   "url": "https://econpapers.repec.org/RePEc:eee:eecrev:v:72:y:2014:i:c:p:52-75",
+   "read": "Quote from the abstract on this page. The 75% figure is from the authors' LSE Democratic Audit column, which doesn't make clear exactly how it was measured.",
+   "q": {
+    "prompt": "What raised the odds of suffrage reform in Europe, 1820–1938?",
+    "options": [
+     "Economic growth",
+     "Revolutions in neighbouring countries",
+     "Railway building",
+     "Royal marriages"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Odds of widening the vote (no revolution nearby = 1)",
+    "bars": [
+     [
+      "No revolution next door",
+      1,
+      "1",
+      "#c9962c"
+     ],
+     [
+      "After a revolution next door",
+      1.75,
+      "1.75",
+      "#b5523b"
+     ]
+    ],
+    "note": "From the authors' column; how the 75% was measured isn't clear."
+   }
+  },
+  {
+   "id": "phones",
+   "section": 4,
+   "title": "The people already in the job pay",
+   "figure": "50–80%",
+   "figureLabel": "fall in operator jobs for young women where exchanges were automated",
+   "body": "Between 1920 and 1940, AT&T replaced switchboard operators with automatic switching in over half the US network. In cities that automated, operator jobs for young women fell 50–80%. Young women who entered work later found clerical and service jobs instead, so their overall employment didn't fall. The women already working as operators took the hit. This is the strongest study in the whole project so far (graded A).",
+   "quote": "Although automation eliminated most of these jobs, it did not reduce future cohorts' overall employment [...] incumbent telephone operators were most impacted, and a decade later more likely to be in lower-paying occupations or no longer working.",
+   "source": "Feigenbaum & Gross (2024), Quarterly Journal of Economics 139(3)",
+   "url": "https://www.nber.org/papers/w28061",
+   "read": "Quote from the abstract on this page. The 50–80% figure is from the full paper (read 1 Dec).",
+   "q": {
+    "prompt": "When AT&T automated telephone switching, who bore most of the cost?",
+    "options": [
+     "Young women entering work later",
+     "Operators already in the job",
+     "AT&T's shareholders",
+     "Male clerks"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "range",
+    "title": "Fall in operator jobs for young women where exchanges automated, %",
+    "min": 0,
+    "max": 100,
+    "ticks": [
+     0,
+     25,
+     50,
+     75,
+     100
+    ],
+    "band": [
+     50,
+     80,
+     "50–80% fall"
+    ],
+    "color": "#b5523b"
+   },
+   "grade": "A"
+  },
+  {
+   "id": "lifeyears",
+   "section": 4,
+   "title": "Losing the job can cost years of life",
+   "figure": "+44%",
+   "figureLabel": "men's death risk in the four years after a Swedish plant closure",
+   "body": "Studies that follow workers after a plant closes find they die sooner. In Sweden, men's death risk rose about 44% in the four years after a closure, with suicide and alcohol deaths roughly doubled, even with generous benefits; over 12 years the excess was much smaller, so many deaths came sooner rather than extra. In the US, laid-off men's death rates stayed about 10–15% higher for decades, though the cleanest comparison gives about half that. In Denmark the effect was about half the US one. The pattern is consistent; the size depends on the study and probably on the safety net.",
+   "quote": "",
+   "source": "Eliason & Storrie (2009), Journal of Human Resources 44(2)",
+   "url": "https://doi.org/10.1353/jhr.2009.0020",
+   "read": "Full text read 4 Dec. Also Sullivan & von Wachter (2009, QJE) and Browning & Heinesen (2012), full texts.",
+   "grade": "B (short-run); C for long-run sizes",
+   "extra": {
+    "label": "Sullivan & von Wachter (2009)",
+    "url": "https://doi.org/10.1162/qjec.2009.124.3.1265"
+   },
+   "q": {
+    "prompt": "In Sweden, what happened to men's suicide and alcohol deaths after a plant closure?",
+    "options": [
+     "No change",
+     "Roughly doubled",
+     "Fell",
+     "Rose 10%"
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "timing",
+   "section": 4,
+   "title": "For US men, a layoff in a slump costs twice as much",
+   "figure": "1.4 vs 2.8 yrs",
+   "figureLabel": "earnings lost by US men in mass layoffs: unemployment under 6% vs over 8%",
+   "body": "Using US Social Security records from 1974 to 2008, Davis and von Wachter measured what men lose after a mass layoff (a large firm cutting much of its workforce at once). They added up the lost earnings over 20 years and expressed them in today's money. A layoff in a slump costs about twice as much as one in good times.",
+   "quote": "In present value terms, men lose an average of 1.4 years of pre-displacement earnings if displaced in mass-layoff events that occur when the national unemployment rate is below 6 percent. They lose a staggering 2.8 years of pre-displacement earnings if displaced when the unemployment rate exceeds 8 percent.",
+   "source": "Davis & von Wachter (2011), Brookings Papers on Economic Activity",
+   "url": "https://www.nber.org/papers/w17638",
+   "read": "Quote from the abstract on this page.",
+   "q": {
+    "prompt": "A US man laid off in a mass layoff when unemployment is over 8% loses about how much, over 20 years?",
+    "options": [
+     "6 months' earnings",
+     "1.4 years' earnings",
+     "2.8 years' earnings",
+     "Nothing in the long run"
+    ],
+    "answer": 2
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Years of earnings lost after a mass layoff (US men)",
+    "bars": [
+     [
+      "Laid off in good times (unemployment under 6%)",
+      1.4,
+      "1.4 years",
+      "#c9962c"
+     ],
+     [
+      "Laid off in a slump (unemployment over 8%)",
+      2.8,
+      "2.8 years",
+      "#b5523b"
+     ]
+    ]
+   },
+   "grade": "not yet graded"
+  },
+  {
+   "id": "retrain",
+   "section": 4,
+   "title": "Retraining pays, but the gain fades",
+   "figure": "$50,000",
+   "figureLabel": "extra earnings over 10 years for approved US workers",
+   "body": "The US Trade Adjustment Assistance programme pays displaced workers to retrain, with longer unemployment benefits. Workers' cases were handed, effectively at random, to strict or lenient investigators, so similar workers ended up approved or not by luck. Approved workers earned about $50,000 more in total over ten years, though the extra each year shrank to nothing by the end. The part of the gain that held up longest came from the training, not the extra benefits.",
+   "quote": "I find TAA-approved workers have $50,000 greater cumulative earnings ten years out—driven by both higher incomes and greater labor force participation. Yet annual returns fully depreciate over the same period. [...] sustained returns are delivered by training rather than UI transfers",
+   "source": "Hyman (2022), US Census Bureau working paper CES-WP-22-05",
+   "url": "https://www.census.gov/library/working-papers/2022/adrm/CES-WP-22-05.html",
+   "read": "Quote from the abstract on this page.",
+   "q": {
+    "prompt": "Which part of Trade Adjustment Assistance drove the longest-lasting earnings gains?",
+    "options": [
+     "Extended unemployment payments",
+     "The training",
+     "Moving house",
+     "Neither: the gains disappeared at once"
+    ],
+    "answer": 1
+   },
+   "grade": "not yet graded"
+  },
+  {
+   "id": "robots",
+   "section": 4,
+   "title": "Robots and the radical right",
+   "figure": "",
+   "figureLabel": "",
+   "body": "Across Western Europe, people more exposed to automation gave more support to radical-right parties. The radical left gained too, but much less. Our notes give about 3.5 percentage points between low and high exposure (the bottom and top quarter); that needs checking against the paper's tables before it's used.",
+   "quote": "We propose a measure of individual exposure to automation and show that individuals more vulnerable to negative consequences of automation tend to display more support for the radical right. Automation exposure raises support for the radical left too, but to a significantly lower extent.",
+   "source": "Anelli, Colantone & Stanig (2021), PNAS",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8617521/",
+   "read": "Quote from the summary on this page. The 3.5-point figure is from our notes on the earlier IZA version: check it.",
+   "q": {
+    "prompt": "In Western Europe, what did more exposure to automation do to voting?",
+    "options": [
+     "Raised radical-right support most",
+     "Raised radical-left support most",
+     "Only lowered turnout",
+     "Nothing measurable"
+    ],
+    "answer": 0
+   },
+   "grade": "not yet graded"
+  },
+  {
+   "id": "compensate",
+   "section": 4,
+   "title": "Compensation buys little at the ballot box",
+   "figure": "0–1.5 points",
+   "figureLabel": "fall in the anti-globalisation vote where EU adjustment money arrived",
+   "body": "The EU's Globalisation Adjustment Fund supports workers laid off because of trade. Where it paid out, in regions hit by imports, the vote for an anti-globalisation party fell only a little, by our notes the National Front (now National Rally) in France. The range includes zero, and it's one fund and one party.",
+   "quote": "I find that in regions exposed to rising imports, assistance from the European Globalisation Adjustment Fund generates a small decrease in the vote share of one of Europe’s most prominent anti-globalization parties, which ranges in magnitude from 0 to 1.5 percentage points.",
+   "source": "Rickard (2023), European Union Politics",
+   "url": "https://personal.lse.ac.uk/RICKARD/egf.pdf",
+   "read": "Quote from the abstract (PDF, first page). Our earlier notes said 0.5 points at most; corrected to the paper's 0 to 1.5.",
+   "q": {
+    "prompt": "What did EU adjustment money do to the anti-globalisation vote in France?",
+    "options": [
+     "Cut it sharply",
+     "A small fall, 0 to 1.5 points",
+     "Raised it",
+     "Wiped it out"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "range",
+    "title": "Fall in the anti-globalisation vote where EU money arrived, percentage points",
+    "min": 0,
+    "max": 3,
+    "ticks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "band": [
+     0,
+     1.5,
+     "estimate: 0 to 1.5"
+    ],
+    "color": "#6b7fd6"
+   },
+   "grade": "not yet graded"
+  },
+  {
+   "id": "mokyr",
+   "section": 4,
+   "title": "The counter-view: an old fear, often overdone",
+   "body": "The economic historians Mokyr, Vickers and Ziebarth trace three worries that keep coming back: that machines will take the jobs, that technology will damage how we live, and the opposite, that the big advances are over. By our notes, they argue such anxieties are old and have usually proved wrong in the long run. Even their first worry allows that the short run can hurt, and the Engels' pause card shows how long a short run can be. Caprettini and Voth cite them as calling the machines' role in the Swing riots exaggerated, and answer with their data.",
+   "quote": "First, there is the concern that technological progress will cause widespread substitution of machines for labor, which in turn could lead to technological unemployment and a further increase in inequality in the short run, even if the long-run effects are beneficial.",
+   "source": "Mokyr, Vickers & Ziebarth (2015), Journal of Economic Perspectives 29(3)",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/jep.29.3.31",
+   "read": "Quote from the abstract on this page, which only describes the worries. Their verdict and their view of the riots are from our notes; not yet read in their own paper.",
+   "q": {
+    "prompt": "Which is NOT one of the three technology anxieties Mokyr and co-authors describe?",
+    "options": [
+     "Machines replacing workers",
+     "Harm to how people live",
+     "That the big advances are over",
+     "That machines will become conscious"
+    ],
+    "answer": 3
+   }
+  },
+  {
+   "id": "ai",
+   "section": 4,
+   "title": "Back to AI: so far, the newcomers",
+   "figure": "−19%",
+   "figureLabel": "employment of 22–25-year-olds in AI-exposed jobs vs their peers in less-exposed jobs",
+   "body": "With telephones, the operators already in the job paid most while later newcomers found other work. Early AI evidence from US payroll data looks different: no broad job losses, but young people in AI-exposed jobs are working in them less than their peers in less-exposed jobs, mainly because fewer are being hired. Treat it with care. It's descriptive, not causal, and the authors' own check in census data finds a much smaller gap, about 2%, that could be zero. In Denmark, a stronger study rules out effects on earnings above 2% so far. Other causes may play a part (interest rates, tech firms' post-2022 cutbacks). Our own view, not the paper's: a cost that falls on people who were never hired is harder to see.",
+   "quote": "We find no evidence of widespread, economy-wide job displacement. However, employment of young workers (ages 22–25) in AI-exposed occupations now stands 19% below where it would be had it kept pace with that of their less-exposed peers; experienced workers show no comparable gap. [...] It operates primarily through reduced hiring of young workers rather than increased separations.",
+   "source": "Brynjolfsson, Chandar & Chen, Canaries in the Coal Mine (Stanford Digital Economy Lab, data through June 2026)",
+   "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/",
+   "read": "Quote from the summary on this page; we read the full paper on 1 Dec. Graded 4 Dec: C (descriptive); census check about −2% with an interval including zero.",
+   "q": {
+    "prompt": "In the US payroll data, who is AI affecting so far?",
+    "options": [
+     "Experienced workers, through layoffs",
+     "Young workers, through less hiring",
+     "All workers equally",
+     "No one yet"
+    ],
+    "answer": 1
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Employment in AI-exposed jobs vs peers in less-exposed jobs",
+    "bars": [
+     [
+      "Aged 22–25",
+      19,
+      "−19%",
+      "#b5523b"
+     ],
+     [
+      "Experienced workers",
+      0,
+      "no gap",
+      "#c9962c"
+     ]
+    ]
+   },
+   "grade": "C (descriptive)"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "s1",
+   "place": "Kent, autumn 1830",
+   "scene": "barn",
+   "setup": "You thresh corn with a flail through the winter; it's most of your work until spring. This year the farmer has hired a threshing machine. There are no mills or factories within walking distance, and the common where your family grazed a cow was enclosed twenty years ago.",
+   "question": "Compared with a parish without a machine, how likely is a riot here?",
+   "options": [
+    "Less likely",
+    "About the same",
+    "More likely",
+    "Riots only happened in towns"
+   ],
+   "answer": 2,
+   "reveal": "Riots were about twice as common where machines arrived in the working paper's figures (one and a half times in the published summary), though most parishes with machines didn't riot. The effect was stronger where enclosure had already made labourers poorer, and weaker where other work was nearby.",
+   "cards": [
+    "machines",
+    "moderators"
+   ]
+  },
+  {
+   "id": "sl1",
+   "place": "Near Nottingham, December 1811",
+   "scene": "mill",
+   "setup": "You rent a stocking frame and knit in your cottage. Bread has gone up after two bad harvests and orders have dried up. A hosier in the next village is having cheap 'cut-ups' made on wide frames by lads who never served an apprenticeship, and he pays below the agreed rate. In the spring the hosiers promised to pay the old prices again, but by autumn the promise has fallen apart.",
+   "question": "What did knitters like you most often do next?",
+   "options": [
+    "Smash every frame in the county",
+    "Break the frames of the employers who broke the trade's rules",
+    "Petition Parliament and wait",
+    "Emigrate to America"
+   ],
+   "answer": 1,
+   "reveal": "The knitters picked their targets: frames of employers making cut-ups or paying below the rate, often sparing others. It was a way to force terms, what Hobsbawm called collective bargaining by riot. They also lobbied Parliament for a bill to regulate the trade; the Lords threw it out in July 1812.",
+   "cards": [
+    "lud-knitters",
+    "lud-bargain"
+   ]
+  },
+  {
+   "id": "s2",
+   "place": "An English county town, spring 1831",
+   "scene": "hustings",
+   "setup": "You're one of the few men with a vote. Last autumn, ricks were burned and a machine was smashed a few miles from here. Parliament has been dissolved over the Reform Bill and there's an election.",
+   "question": "What did voters like you tend to do?",
+   "options": [
+    "Back politicians opposed to reform, to restore order",
+    "Back pro-reform politicians",
+    "Stay home",
+    "Back the rioters' own candidates"
+   ],
+   "answer": 1,
+   "reveal": "Voters who saw the riots close up swung towards reform. Aidt and Franck estimate that this gave the reformers their 1831 majority. But the rioters themselves didn't get the vote; it went to better-off men.",
+   "cards": [
+    "voters",
+    "counter",
+    "whogot"
+   ]
+  },
+  {
+   "id": "s3",
+   "place": "Hampshire, 1840",
+   "scene": "field",
+   "setup": "A machine maker offers you, a farmer, a new labour-saving machine. Your parish was at the centre of the 1830 riots; a cousin farms in a county the riots never reached.",
+   "question": "Which of you is more likely to buy one in the years that follow?",
+   "options": [
+    "You",
+    "Your cousin",
+    "No difference",
+    "Neither: the machines were banned"
+   ],
+   "answer": 1,
+   "reveal": "In the working paper, labour-saving technology spread more slowly nearer the uprising for about twenty years. Why isn't settled, and it's from one version of one paper.",
+   "cards": [
+    "slowed"
+   ]
+  },
+  {
+   "id": "s4",
+   "place": "An American city, 1925",
+   "scene": "switchboard",
+   "setup": "You're 19 and work the switchboard at the telephone exchange. AT&T has announced it will install automatic dialling here. Your younger sister will leave school in 1930.",
+   "question": "Ten years later, which of you is likely to be worse off?",
+   "options": [
+    "You",
+    "Your sister",
+    "Both equally",
+    "Neither: the jobs were replaced one for one"
+   ],
+   "answer": 0,
+   "reveal": "Later cohorts found clerical and service work instead. The operators already in the job were more likely to be in lower-paid work or not working a decade on. Early AI evidence so far points the other way: fewer young people hired into exposed jobs. It's early, though.",
+   "cards": [
+    "phones",
+    "ai"
+   ]
+  }
+ ],
+ "gaps": [
+  "Handloom weavers: Humphries & Schneider, and Murray's Scottish wage series, not yet read",
+  "Chartism and 1848: concession vs repression across countries, not yet searched",
+  "How hard Britain repressed the Swing rioters (hangings, transportation): figures not yet in our source log",
+  "Mokyr, Vickers & Ziebarth's full argument",
+  "Kim & Gulotty and Foster & Frieden on compensation: abstracts not yet fetched",
+  "Why Britain first: Allen, Pomeranz and Mokyr not yet checked against their own texts",
+  "Robots and jobs (Acemoglu & Restrepo): unchecked. China shock: overdoses up 40–60% in exposed US counties (Pierce & Schott, B); the main Autor, Dorn & Hanson studies read as abstracts only",
+  "Saiegh (2024) re-analysis of the Swing riots and the vote: abstract only",
+  "Luddites: how many were hanged (Horn says 30+, Wikipedia 60–70); dates of Rawfolds and the Horsfall murder; what happened to the croppers' trade afterwards; Binfield's Writings of the Luddites (the letters themselves) not yet read",
+  "Luddites: no quantitative study found linking wages or bread prices to where frames were broken"
+ ]
+}

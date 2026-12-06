@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Which Jobs Did Computers Take?</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a private study deck, sibling of "Machines and riots"
+   IDEA a 1979 office ledger: ruled paper, carbon-blue band, red-pencil marks for what fell
+   COLOUR carbon blue band, paper card, ink; teal for jobs that grew, red pencil for jobs that shrank, amber for the middle
+   TYPE Zilla Slab + Source Sans 3
+   LAYOUT one card at a time, Back/Next and a progress bar; phone: card full width */
+:root{color-scheme:light dark;--bg:light-dark(#edf0f4,#0f141b);--band:light-dark(#22344f,#172338);--card:light-dark(#ffffff,#18202b);--ink:light-dark(#17202b,#e7ecf2);--soft:light-dark(#56616f,#a6b1be);--line:light-dark(#d6dde6,#2c3746);--rule:light-dark(#e9eef4,#1f2935);--up:light-dark(#11796b,#5fd3bf);--down:light-dark(#b8352a,#ff8b7c);--mid:light-dark(#b7791f,#f0b955);--midbg:light-dark(#fbf1dc,#3a2f17);--grey:light-dark(#8995a3,#6f7c8b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{background:var(--band);color:#eef2f7;margin-top:calc(-1*env(safe-area-inset-top,0px));padding:calc(env(safe-area-inset-top,0px) + 26px) max(5vw,16px,env(safe-area-inset-right,0px)) 22px max(5vw,16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:820px;margin:0 auto}
+h1{font:700 clamp(30px,6vw,46px)/1.05 "Zilla Slab",Georgia,serif;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:#c9d3e0;margin:0 0 16px;font-size:16px}
+.bar{height:8px;background:#36507a;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--mid);width:0;transition:width .3s}
+main{padding:22px max(5vw,16px,env(safe-area-inset-right,0px)) 64px max(5vw,16px,env(safe-area-inset-left,0px))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,4vw,34px);box-shadow:0 1px 0 var(--line)}
+.kick{font:600 13px "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:0 0 6px}
+h2{font:700 clamp(24px,4.2vw,32px)/1.12 "Zilla Slab",Georgia,serif;margin:0 0 14px;letter-spacing:-.01em}
+p{margin:0 0 12px}
+.big{font-size:19px}
+.key{background:var(--midbg);border-left:4px solid var(--mid);padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0}
+.src{font-size:13.5px;color:var(--soft);margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
+.src a{color:inherit}
+.grade{display:inline-block;font:600 12.5px "Source Sans 3",sans-serif;border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:4px;color:var(--soft);white-space:nowrap}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+.job{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
+.job b{display:block;font:700 17px "Zilla Slab",Georgia,serif}
+.job span{font-size:15px;color:var(--soft)}
+.job.m{border-color:var(--mid);background:var(--midbg)}
+.ct{font-weight:600;font-size:15.5px;margin:10px 0 6px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:"Source Sans 3",system-ui,sans-serif;fill:var(--ink)}
+svg .s{fill:var(--soft);font-size:12.5px}
+.nav{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:16px}
+.nav button,.q button{font:600 16px "Source Sans 3",sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.nav button.go{background:var(--band);color:#fff;border-color:var(--band)}
+.nav button:disabled{opacity:.4;cursor:default}
+.count{font-size:14px;color:var(--soft)}
+.q{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.q p{font-weight:600;margin-bottom:8px}
+.q .a{display:none;margin-top:10px;color:var(--soft)}
+.opts{display:grid;gap:8px}
+.q .opt{text-align:left;font-weight:400;line-height:1.35;width:100%}
+.q .opt:not(:disabled):hover{border-color:var(--band)}
+.q .opt:disabled{cursor:default;opacity:.75}
+.q .opt.yes{opacity:1;border:2px solid var(--up);background:color-mix(in srgb,var(--up) 12%,var(--card))}
+.q .opt.no{opacity:1;border:2px solid var(--down);background:color-mix(in srgb,var(--down) 10%,var(--card))}
+.q .a b{color:var(--ink)}
+.q.open .a{display:block}
+ul.plain{margin:6px 0 12px;padding-left:20px}ul.plain li{margin-bottom:6px}
+a{color:var(--up)}
+.watch{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;background:var(--bg)}
+.watch h3{font:700 19px/1.2 "Zilla Slab",Georgia,serif;margin:0 0 8px}
+.watch dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 0 6px;font-size:15.5px}
+.watch dt{font-weight:600;color:var(--soft)}.watch dd{margin:0}
+.verdict{display:inline-block;font:600 13px "Source Sans 3",sans-serif;border-radius:999px;padding:1px 10px;margin-left:6px;vertical-align:2px}
+.v-yes{background:color-mix(in srgb,var(--down) 15%,var(--card));color:var(--down)}.v-some{background:var(--midbg);color:var(--mid)}.v-no{background:color-mix(in srgb,var(--up) 14%,var(--card));color:var(--up)}
+@media (max-width:560px){.watch dl{grid-template-columns:1fr}.watch dd{margin-bottom:6px}}
+.hb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:3px 12px;align-items:center;font-size:14px;margin:4px 0 8px}
+.hb .gh{grid-column:1/-1;font-weight:700;margin-top:8px}
+.hb .nm{text-align:right;color:var(--soft);line-height:1.25}
+.hb .tr{position:relative;height:20px}
+.hb .tr i{position:absolute;top:2px;height:16px;border-radius:2px}
+.hb .tr b{position:absolute;top:0;font-size:13px;line-height:20px;white-space:nowrap}
+.hb .ax{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--line)}
+.hn{font-size:13px;color:var(--soft);margin:2px 0 6px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin:6px 0 10px}.leg span{display:flex;align-items:center;gap:6px}.leg i{width:14px;height:4px;border-radius:2px;display:inline-block}
+@media (max-width:560px){.hb{grid-template-columns:1fr}.hb .nm{text-align:left;color:var(--ink);margin-top:4px}}
+@media (max-width:560px){body{font-size:16.5px}.big{font-size:18px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Which jobs did computers take?</h1>
+<p class="sub">A study deck on the "hollowing out" of middle-paid work, for the Dark Interval intro. Private.</p>
+<div class="bar"><i id="prog"></i></div>
+</div></header>
+<main><div class="wrap">
+<div class="card" id="card" aria-live="polite"></div>
+<div class="nav"><button id="back">← Back</button><span class="count" id="count"></span><button id="next" class="go">Next →</button></div>
+</div></main>
+<script>
+{
+const C={up:'var(--up)',down:'var(--down)',mid:'var(--mid)',grey:'var(--grey)'};
+let W=720;
+const fmt=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1);
+
+/* ---------- charts ---------- */
+function usLines(){
+  // BLS Current Population Survey via FRED, annual averages of monthly levels, as % of the five groups (2026 = Jan–Nov)
+  const yrs=[1983,1985,1988,1991,1994,1997,2000,2003,2006,2009,2012,2015,2018,2021,2024,2026];
+  const S=[
+    {n:'Managers & professionals',c:C.up,v:[29.0,29.2,29.9,30.4,31.1,32.3,33.2,34.0,34.4,36.2,37.1,38.4,40.0,43.3,45.1,45.1]},
+    {n:'Sales & office',c:C.down,v:[27.6,27.6,27.5,27.1,26.8,26.3,25.9,25.2,24.7,23.4,22.7,22.2,21.4,20.2,19.0,19.1]},
+    {n:'Service',c:C.grey,v:[15.9,15.5,15.1,15.4,15.3,15.1,14.9,15.7,16.3,17.0,17.5,17.1,17.2,16.3,16.9,16.8]},
+    {n:'Production & transport',c:C.mid,v:[16.3,16.3,16.1,15.8,15.4,14.8,14.7,13.9,13.3,12.6,12.1,11.8,11.3,10.6,10.1,10.2]},
+    {n:'Building, repair & farm',c:'light-dark(#6b5ca5,#b3a6ee)',v:[11.3,11.4,11.4,11.3,11.4,11.5,11.3,11.3,11.4,10.8,10.6,10.4,10.1,9.6,9.0,8.9]}];
+  const nar=W<560,L=38,R=nar?14:200,T=14,B=30,H=nar?260:330,x=y=>L+(y-1983)/(2026-1983)*(W-L-R),y=v=>T+(50-v)/50*(H-T-B);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line chart: share of US jobs in five occupation groups, 1983 to 2026">`;
+  for(const g of [0,10,20,30,40,50])s+=`<line x1="${L}" x2="${W-R}" y1="${y(g)}" y2="${y(g)}" stroke="var(--rule)"/><text class="s" x="${L-8}" y="${y(g)+4}" text-anchor="end">${g}%</text>`;
+  for(const yr of nar?[1983,2000,2026]:[1983,1990,2000,2010,2020,2026])s+=`<text class="s" x="${x(yr)}" y="${H-8}" text-anchor="middle">${yr}</text>`;
+  let ends=S.map(d=>({d,yy:y(d.v[d.v.length-1])})).sort((a,b)=>a.yy-b.yy);
+  for(let i=1;i<ends.length;i++)if(ends[i].yy-ends[i-1].yy<17)ends[i].yy=ends[i-1].yy+17;
+  for(const d of S){s+=`<polyline fill="none" stroke="${d.c}" stroke-width="3" stroke-linejoin="round" points="${d.v.map((v,i)=>x(yrs[i])+','+y(v)).join(' ')}"/>`;}
+  if(nar)return s+'</svg><div class="leg">'+S.map(d=>`<span><i style="background:${d.c}"></i>${d.n} ${d.v[d.v.length-1]}%</span>`).join('')+'</div>';
+  for(const e of ends){const d=e.d,last=d.v[d.v.length-1];s+=`<text x="${W-R+8}" y="${e.yy+4}" font-size="13.5" font-weight="600" style="fill:${d.c}">${d.n} ${last}%</text>`;}
+  return s+'</svg>';
+}
+function usMiddle(){
+  const d=[[1979,60],[2007,49],[2012,46]];const H=200,bw=Math.min(120,(W-40)/3*.62),gap=Math.min(70,(W-40)/3*.38),L=Math.max(0,(W-3*bw-2*gap)/2);
+  let s=`<svg viewBox="0 0 ${W} ${H+40}" role="img" aria-label="Bar chart: middle-paid jobs were 60% of US jobs in 1979, 49% in 2007 and 46% in 2012">`;
+  d.forEach(([yr,v],i)=>{const h=v/60*H*.9,x=L+i*(bw+gap);s+=`<rect x="${x}" y="${H-h}" width="${bw}" height="${h}" rx="4" style="fill:var(--mid)"/><text x="${x+bw/2}" y="${H-h-8}" text-anchor="middle" font-size="22" font-weight="700">${v}%</text><text class="s" x="${x+bw/2}" y="${H+22}" text-anchor="middle" style="font-size:15px">${yr}</text>`});
+  return s+'</svg>';
+}
+function hbar(groups,lo,hi,unit){
+  const span=hi-lo,z=(-lo)/span*100;
+  let h='<div class="hb" role="img" aria-label="'+unit+'">';
+  for(const [gn,list] of groups){if(gn)h+=`<div class="gh">${gn}</div>`;
+    for(const [n,v] of list){const w=Math.abs(v)/span*100,col=v>=0?C.up:C.down;
+      const bar=v>=0?`<i style="left:${z}%;width:${Math.max(w,.4)}%;background:${col}"></i><b style="left:calc(${z+w}% + 5px);color:${col}">${fmt(v)}</b>`:`<i style="left:${z-w}%;width:${w}%;background:${col}"></i><b style="right:calc(${100-z+w}% + 5px);color:${col}">${fmt(v)}</b>`;
+      h+=`<div class="nm">${n}</div><div class="tr"><span class="ax" style="left:${z}%"></span>${bar}</div>`;}}
+  return h+`</div><p class="hn">${unit}</p>`;
+}
+function europeJobs(){
+  const G=[['Best-paid jobs',[['Corporate managers',0.59],['Science & engineering professionals',1.36],['Health professionals',0.57],['Other professionals',1.38],['Managers of small firms',0.17],['Science & engineering technicians',0.21],['Other associate professionals',0.79],['Health associate professionals',0.55]]],
+   ['Middle-paid jobs',[['Power-plant & other plant operators',-0.25],['Metal & machinery trades',-2.08],['Drivers & mobile plant operators',-0.48],['Office clerks',-2.06],['Precision, craft & printing trades',-0.54],['Building & extraction trades',-0.64],['Customer service clerks',0.06],['Machine operators & assemblers',-1.63],['Other craft trades',-1.66]]],
+   ['Lowest-paid jobs',[['Labourers (mining, building, factory, transport)',-0.55],['Personal care & protective service',2.36],['Shop salespeople & models',-0.11],['Cleaning, food & other basic service',1.95]]]];
+  return hbar(G,-3.2,3.4,'Change in percentage points of all hours worked, 1993–2010');
+}
+function europeCountries(){
+  const d=[['Ireland',-14.85],['Belgium',-12.07],['Spain',-11.95],['United Kingdom',-10.94],['Luxembourg',-10.76],['Greece',-10.65],['Finland',-10.60],['Italy',-10.59],['Austria',-10.44],['Denmark',-10.30],['Sweden',-9.55],['France',-8.60],['Norway',-8.47],['Netherlands',-7.56],['Germany',-6.74],['Portugal',-4.86]];
+  return hbar([['',d]],-19,0.01,'Fall in the share of hours worked in middle-paid jobs, percentage points, 1993–2010');
+}
+function huntNunn(){
+  const rows=[['1979',25,50,25],['2018',18,47,35]];const L=48,bw=W-L-10,H=W<560?170:150;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Stacked bars: in 1979 a quarter of US workers were in the bottom wage group, half in the middle two and a quarter in the top; by 2018 it was 18%, 47% and 35%">`;
+  rows.forEach(([yr,a,b,c],i)=>{const y=i*58+6;let x=L;s+=`<text x="${L-10}" y="${y+28}" text-anchor="end" font-weight="700">${yr}</text>`;
+    for(const [v,col,n] of [[a,'var(--grey)','bottom'],[b,'var(--mid)','middle two'],[c,'var(--up)','top']]){const w=v/100*bw;s+=`<rect x="${x}" y="${y}" width="${w-2}" height="40" rx="3" style="fill:${col}"/><text x="${x+w/2}" y="${y+25}" text-anchor="middle" font-size="14" font-weight="700" style="fill:#fff">${v}%${i==0&&W>=560?' '+n:''}</text>`;x+=w;}});
+  return s+`</svg><div class="leg"><span><i style="background:var(--grey)"></i>Bottom pay group</span><span><i style="background:var(--mid)"></i>Middle two</span><span><i style="background:var(--up)"></i>Top</span></div><p class="hn">US workers sorted into four pay groups, each a quarter of workers in 1979 (pay adjusted for prices)</p>`;
+}
+
+function mini(S,lo,hi,unit){
+  const nar=W<560,L=34,R=nar?12:170,T=10,B=24,H=nar?150:170,ys=S[0].p.map(d=>d[0]),x0=ys[0],x1=ys[ys.length-1];
+  const x=y=>L+(y-x0)/(x1-x0)*(W-L-R),y=v=>T+(hi-v)/(hi-lo)*(H-T-B);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${S.map(d=>d.n+' '+d.p.map(q=>q[0]+': '+q[1]).join(', ')).join('; ')}">`;
+  for(const g of [lo,(lo+hi)/2,hi])s+=`<line x1="${L}" x2="${W-R}" y1="${y(g)}" y2="${y(g)}" stroke="var(--rule)"/><text class="s" x="${L-6}" y="${y(g)+4}" text-anchor="end">${+g.toFixed(1)}</text>`;
+  for(const yr of ys)s+=`<text class="s" x="${x(yr)}" y="${H-6}" text-anchor="middle">${nar&&yr!==x0&&yr!==x1?'':yr}</text>`;
+  let ends=S.map(d=>({d,yy:y(d.p[d.p.length-1][1])})).sort((a,b)=>a.yy-b.yy);for(let i=1;i<ends.length;i++)if(ends[i].yy-ends[i-1].yy<16)ends[i].yy=ends[i-1].yy+16;
+  for(const d of S){s+=`<polyline fill="none" stroke="${d.c}" stroke-width="3" stroke-linejoin="round" points="${d.p.map(q=>x(q[0])+','+y(q[1])).join(' ')}"/>`;for(const q of d.p)s+=`<circle cx="${x(q[0])}" cy="${y(q[1])}" r="3" style="fill:${d.c}"/>`;}
+  if(nar)return s+'</svg><div class="leg">'+S.map(d=>`<span><i style="background:${d.c}"></i>${d.n} ${d.p[d.p.length-1][1]}${unit}</span>`).join('')+'</div>';
+  for(const e of ends)s+=`<text x="${W-R+8}" y="${e.yy+4}" font-size="13" font-weight="600" style="fill:${e.d.c}">${e.d.n} ${e.d.p[e.d.p.length-1][1]}${unit}</text>`;
+  return s+'</svg>';
+}
+/* ---------- cards ---------- */
+const A=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const CARDS=[
+{k:'Start here',h:'What does “hollowing out” mean?',f:()=>`<p class="big">Picture every job in the economy lined up by how much it pays, from cleaners and carers at one end to surgeons and managers at the other.</p>
+<p>“Hollowing out” is the claim that, as computers spread, jobs in the <b>middle</b> of that line shrank, while jobs at both ends grew. Economists call it <b>job polarisation</b>.</p>
+<div class="key">Two different claims hide inside it, and the evidence treats them very differently:<br>1. <b>The number of middle-paid jobs</b> shrank. Strong evidence (our confidence: 65).<br>2. <b>The pay</b> of middle-class workers was squeezed. Weak evidence (our confidence: 25).</div>
+<p>This deck is mostly about the first.</p>`},
+{k:'The jobs',h:'Who was in the middle?',f:()=>`<p>The “middle” is four big groups of jobs, which made up most of American work in 1979:</p>
+<div class="jobs">
+<div class="job m"><b>Office and admin</b><span>Secretaries, typists, filing clerks, bookkeepers, bank tellers, switchboard operators, data-entry clerks</span></div>
+<div class="job m"><b>Sales</b><span>Shop and counter staff, sales representatives</span></div>
+<div class="job m"><b>Production and craft</b><span>Machinists, assemblers, printers, metal workers, repairers</span></div>
+<div class="job m"><b>Operators and labourers</b><span>Machine operators, factory hands, packers</span></div></div>
+<p>What they have in common: much of the work follows <b>clear, repeatable rules</b>. Add up the column, file the form, put part A into part B. Economists call these <b>routine tasks</b>, and rules are exactly what a computer can be programmed to follow.</p>
+<p>The jobs computers <i>couldn't</i> do well were at the ends: <b>thinking and problem-solving</b> work (managers, engineers, nurses, analysts), which computers made more productive, and <b>hands-on, face-to-face</b> work (carers, cleaners, cooks, security guards), which is hard to write rules for.</p>
+<p class="src">Examples are illustrative. Groups: Autor (2015), ${A('https://doi.org/10.1257/jep.29.3.3','Journal of Economic Perspectives')} <span class="grade">B</span>. Routine-task idea: Autor, Levy &amp; Murnane (2003), ${A('https://www.nber.org/papers/w8337','NBER w8337')} <span class="grade">B</span>.</p>`},
+{k:'Chart 1 · United States',h:'The middle shrank from 60% to 46% of US jobs',f:()=>`<p class="ct">Share of US jobs in sales, office, production and operator work</p>${usMiddle()}
+<p>In 1979, six in ten American jobs were in these four groups. By 2012 it was under half. That’s millions of people who, a generation earlier, would have been typing, filing or working a machine line.</p>
+<p class="src">Autor (2015), ${A('https://doi.org/10.1257/jep.29.3.3','“Why Are There Still So Many Jobs?”')}, p. 14. US Census and American Community Survey, full-time-equivalent workers aged 16–64. <span class="grade">B</span></p>`},
+{k:'Chart 2 · United States, to now',h:'Where did the work go? Mostly up',f:()=>`<p class="ct">Share of US jobs by occupation group, 1983–2026</p>${usLines()}
+<p>This is the official monthly jobs survey, up to last month. Look at the two falling lines: <b>sales and office</b> (red) and <b>production and transport</b> (amber). Now look at where the share went. Not mainly into low-paid <b>service</b> work (grey), which barely moved. It went into <b>managers and professionals</b> (teal), up from 29% to 45%.</p>
+<div class="key">That’s the surprise: in the US, the middle mostly shrank <b>upwards</b>.</div>
+<p>One thing to notice for AI: in the last three years the falling lines have flattened. No AI effect is visible here yet.</p>
+<p class="src">US Bureau of Labor Statistics, Current Population Survey, via FRED (series ${A('https://fred.stlouisfed.org/series/LNU02032201','LNU02032201')}, 204, 205, 206, 207); annual averages, 2026 is January–November. The groups are broader than Autor’s, and the job classifications changed in 2003, 2011 and 2020; the 2020 jump in managers and professionals is partly Covid, when low-paid service jobs were lost first. Official data.</p>`},
+{k:'Chart 3 · Europe, job by job',h:'The same shape in Europe: a dip in the middle',f:()=>`<p class="ct">Change in share of all hours worked, 16 Western European countries, 1993–2010. Jobs listed from best-paid to lowest-paid.</p>${europeJobs()}
+<p>Read it top to bottom. The best-paid jobs nearly all grew (teal). The middle nearly all shrank (red): <b>office clerks</b>, <b>metal and machinery trades</b>, <b>machine operators</b>. At the bottom, <b>personal care</b> and <b>cleaning and food service</b> grew. That’s the “hollow”: growth at both ends, loss in the middle.</p>
+<p class="src">Goos, Manning &amp; Salomons (2014), ${A('https://doi.org/10.1257/aer.104.8.2509','American Economic Review')}, Table 1. <span class="grade">B</span> for the description; C for the claim that technology rather than offshoring caused it.</p>`},
+{k:'Chart 4 · Europe, country by country',h:'Every country lost middle-paid jobs',f:()=>`<p class="ct">Fall in the share of hours worked in middle-paid jobs, 1993–2010</p>${europeCountries()}
+<p>All sixteen, from Portugal (about 5 points) to Ireland (about 15). Countries with very different laws, unions and welfare systems saw the same pattern. That’s one reason economists think a shared technology, not national politics, drove it.</p>
+<p class="src">Goos, Manning &amp; Salomons (2014), ${A('https://doi.org/10.1257/aer.104.8.2509','AER')}, Table 2. <span class="grade">B</span></p>`},
+{k:'Chart 5 · People, not jobs',h:'Sorting people by pay tells the same “up” story',f:()=>`<p class="ct">Share of US workers in each pay group</p>${huntNunn()}
+<p>A different way to look: forget job titles and sort workers by what they earn (adjusted for prices). The middle two groups shrank only a little, 50% to 47%. The bottom shrank <i>more</i>, and the top grew from 25% to 35%.</p>
+<p>So the low-paid end didn’t swell, as “hollowing out” suggests. Whether low-paid jobs grew at all before the 2000s is disputed.</p>
+<p class="src">Hunt &amp; Nunn (2019 working paper; published in Labour Economics, 2022), ${A('https://doi.org/10.1016/j.labeco.2022.102117','“Has U.S. Employment Really Polarized?”')}, Figure 2. <span class="grade">B</span></p>`},
+{k:'Before computers',h:'It started before the office computer',f:()=>`<p>Middle-paid jobs were already shrinking in the <b>1950s, 60s and 70s</b>, long before a computer sat on every desk. Since 1979 they’ve lost about 4.5 percentage points of all jobs each decade.</p>
+<p>So computers sped up and shaped a long shift, rather than starting it. Factories had been mechanising, and the economy moving from making things to services, for decades.</p>
+<div class="key">The honest summary: computers are the leading explanation for the <b>number</b> of middle jobs falling, but not the only one. Trade with China, recessions, and weaker unions and minimum wages also matter, especially after 2000. Whether computers squeezed middle-class <b>pay</b> is much less clear.</div>
+<p class="src">Mishel, Schmitt &amp; Shierholz (2013), ${A('https://cepr.net/report/dont-blame-the-robots/','“Don’t Blame the Robots”')} (EPI and CEPR; read in part) <span class="grade">C</span>. Autor &amp; Dorn (2013), ${A('https://doi.org/10.1257/aer.103.5.1553','AER')}: their own pay results are weak <span class="grade">B/C</span>.</p>`},
+{k:'Why it matters for the book',h:'It went fairly right, but the bill went to the next generation',f:()=>`<p>Follow the people who were <b>in</b> those jobs when they shrank, and on average they did fairly well. In the US, about five in six who left routine work moved up. In Sweden, workers whose jobs were shrinking lost only about 2–5% of their career earnings.</p>
+<p>But not everyone. The lowest-paid people in those jobs lost more: about 8–11% of their earnings and more than a year of work, in Sweden. In the US, those who moved down into service work took a 14% pay cut, and made it up within about ten years.</p>
+<div class="key">The surprise: the jobs mostly shrank because fewer young people went into them. In the US, young men with only a high-school education who once would have gone into factory and machine work often <b>didn’t work at all</b>. The cost didn’t disappear. It moved to the next generation.</div>
+<p>And in the same years a different shock went much worse. Cheap imports from China arrived fast and hit particular factory towns, where drug-overdose deaths rose. Slow and spread out against fast and concentrated: that contrast supports the book’s lever that <b>pace and spread matter</b>.</p>
+<p class="src">Edin et al. (2023), ${A('https://personal.lse.ac.uk/michaels/Edin_Evans_Graetz_Hernnas_Michaels_Occupational_decline.pdf','Economic Journal')} <span class="grade">B</span>. Cortes (2016), ${A('https://ideas.repec.org/a/ucp/jlabec/doi10.1086-682289.html','Journal of Labor Economics')} <span class="grade">B/C</span>. Cortes, Jaimovich &amp; Siu (2017), ${A('https://www.nber.org/papers/w22918','NBER w22918')} <span class="grade">C</span>. China: Pierce &amp; Schott (2020), ${A('https://doi.org/10.1257/aeri.20180396','AER: Insights')} <span class="grade">B</span>. Telephone operators: Feigenbaum &amp; Gross (2024), ${A('https://www.nber.org/papers/w28061','NBER w28061')} <span class="grade">A</span>.</p>`},
+{k:'Where did they go?',h:'The young men who never started: mostly at home with family',f:()=>`<p>So what happened to the young men who, a generation earlier, would have walked into a factory or machine job?</p>
+<p class="ct">Non-working US men aged 21–30 living with a parent or close relative</p>
+<div class="hb" role="img" aria-label="46% in 2000–03, 67% in 2012–15"><div class="nm">2000–03</div><div class="tr"><i style="left:0;width:46%;background:var(--grey)"></i><b style="left:calc(46% + 6px)">46%</b></div><div class="nm">2012–15</div><div class="tr"><i style="left:0;width:67%;background:var(--down)"></i><b style="left:calc(67% + 6px);color:var(--down)">67%</b></div></div>
+<ul class="plain">
+<li><b>Living with family, not on welfare.</b> Two in three lived with a parent or relative. For young men out of work, other people in the household supplied over 80% of the household’s income. Disability benefits barely matter under 45, and single young men get little welfare. Many were poor, but few were destitute: the family was the safety net.</li>
+<li><b>Gaming? The time is real, the cause isn’t proven.</b> They spent about ten hours a week on computer games and other screen leisure, double the earlier level. One well-known study argues better games pulled them out of work, but the evidence for that is weak, and it’s disputed.</li>
+<li><b>Prison: big for some, invisible in the counts.</b> Around a fifth of black men and over a quarter of high-school dropouts have been in prison, which hurts their later job chances. Men in prison aren’t in any of these surveys, so they’re missing rather than counted.</li>
+<li><b>Men more than women.</b> Where factory jobs vanished, young men lost more work and pay than young women, and fewer young women married. Young women moved back in with parents too, though: 20% to 34% of all young women, against 23% to 35% of young men, 2000–2015.</li>
+<li><b>YouTubers and gig work?</b> None of these studies measure it. It’s a gap.</li></ul>
+<div class="key">The big picture from a review of the evidence: the main reason fewer American men work is that demand for their work fell (imports and robots), not welfare, disability, prison or games.</div>
+<p class="src">Aguiar, Bils, Charles &amp; Hurst (2021), ${A('https://www.nber.org/papers/w23552','NBER w23552')} <span class="grade">B facts / C games</span>. Binder &amp; Bound (2019), ${A('https://www.nber.org/papers/w25577','NBER w25577')} <span class="grade">B</span>. Autor, Dorn &amp; Hanson (2019), ${A('https://www.nber.org/papers/w23173','NBER w23173')} <span class="grade">B</span>. Abraham &amp; Kearney (2020), ${A('https://www.nber.org/papers/w24333','NBER w24333')} <span class="grade">B/C</span>.</p>`},
+{k:'Were they fine?',h:'Maybe happier at 25. The bill comes later',f:()=>`<p>One study found something surprising: in the 2000s, young American men without a degree said they were <i>happier</i> than before, including the ones not working (81% to 88% “very” or “pretty” happy). But that result is weak: small samples, only just significant <span class="grade">C</span>.</p>
+<p>And almost all the evidence on the harm of being out of work is about <b>losing</b> a job. Someone who never started has no job title or colleagues to lose. So it’s possible that never starting hurts less at the time. Nothing yet shows that.</p>
+<p>What the evidence does show is that a bad start <b>costs later</b>:</p>
+<ul class="plain"><li><b>Pay.</b> British men out of work for a year or more before 23 still earned 12–15% less at 42.</li>
+<li><b>The damage comes back.</b> Americans who left school in a bad job market lost pay early on; the loss faded by their early 30s, then returned from their late 30s.</li>
+<li><b>Family and health.</b> By their 40s they married less, divorced more, and died at higher rates: about 2% more for each extra point of unemployment when they left school.</li></ul>
+<div class="key">So the honest answer to “were they fine?” is: maybe at 25, often not at 45. A study that stopped at 35 would have called it temporary. One caveat: these studies follow people who mostly did start working, so for the young men who never did, the long-run picture is probably worse, but it hasn’t been measured.</div>
+<p>For AI, that’s the warning. If AI mainly means fewer young people get hired, the distress may look small now, and the costs show up twenty years later, long after anyone is watching.</p>
+<p class="src">Aguiar et al. (2021), ${A('https://www.nber.org/papers/w23552','NBER w23552')}, Table 12 <span class="grade">C</span>. Gregg &amp; Tominey (2005), ${A('https://ideas.repec.org/a/eee/labeco/v12y2005i4p487-509.html','Labour Economics')} <span class="grade">B</span>. Schwandt &amp; von Wachter (2023), ${A('https://www.nber.org/papers/w26638','NBER w26638')} <span class="grade">B</span>.</p>`},
+{k:'A puzzle',h:'If people moved up, why did inequality grow?',f:()=>`<p class="big">Both are true, and the reason is in how they’re measured.</p>
+<p>The “moved up” chart sorts workers into pay bands fixed in 1979, adjusted for prices. Over 40 years most people’s pay rose, so people crossed into higher bands. That measures whether people are better off than before.</p>
+<p>Inequality measures the <b>gap</b>. Picture everyone climbing a ladder, but the people at the top climbing much faster. Everyone is higher up, and the distance between top and bottom still grows.</p>
+<ul class="plain"><li><b>1980 to 2019:</b> the gap between well-paid and low-paid US workers widened a lot. The top 1%’s share of income before tax rose in every major estimate; after taxes and benefits, how much it rose is disputed.</li>
+<li><b>2019 to 2023:</b> a surprise. The tight post-Covid job market lifted the lowest-paid fastest, undoing about a third of the widening since 1979. Whether that lasts is open.</li>
+<li><b>One more catch:</b> pay figures only count people in work. The young men who stopped working drop out of them, so the figures understate how badly the bottom did.</li></ul>
+<p class="src">Hunt &amp; Nunn (2022), ${A('https://doi.org/10.1016/j.labeco.2022.102117','Labour Economics')} <span class="grade">B</span>. Autor, Dube &amp; McGrew (2024), ${A('https://www.nber.org/papers/w31010','NBER w31010')} <span class="grade">B</span>. Gale, Sabelhaus &amp; Thorpe (2023), ${A('https://www.brookings.edu/articles/measuring-income-inequality-a-primer-on-the-debate','Brookings')} <span class="grade">C</span>.</p>`},
+{k:'And AI?',h:'The escape route may be the part under threat',f:()=>`<p>The computer transition went fairly well because people could move <b>up</b>, into thinking and problem-solving work that computers couldn’t do.</p>
+<p>AI is aimed squarely at that work: writing, analysis, coding, drafting, advising. Early studies suggest the jobs most exposed to AI are better-paid ones, the opposite of the computer era.</p>
+<div class="key">If that holds, the route out that made the last transition work could be the one that narrows. That’s a question for the book, not a finding.</div>
+<p class="src">Exposure: Eloundou et al. (2023/2024), ${A('https://arxiv.org/abs/2303.10130','“GPTs are GPTs”')}, not yet graded. The Monitor’s gauges for young workers in exposed jobs and for AI use in businesses track whether it is happening.</p>`},
+{k:'Check yourself',h:'Nine questions',quiz:[
+{q:'What happened by their 40s to people who started out in a bad job market?',o:['Nothing: the effects were gone by 30','They earned less, married less and died at higher rates, after an apparent recovery in their early 30s','They earned more, because they had worked harder'],a:1,e:'The pay loss faded by the early 30s, then came back from the late 30s, along with fewer marriages, more divorce and higher death rates.'},
+{q:'What happened to most young US men who never started work?',o:['They mostly went on welfare or disability benefits','They mostly lived with parents or relatives, supported by family','They mostly became online creators'],a:1,e:'Two in three non-working men aged 21–30 lived with a parent or relative by 2012–15, and family income was most of their support. Welfare and disability mattered little for men under 45.'},
+{q:'How can “people moved up” and “inequality grew” both be true?',o:['They can’t: one of the studies is wrong','The pay bands are fixed in real terms, so rising pay moves people up, while the top pulled further ahead','Because everyone’s pay fell equally'],a:1,e:'Fixed bands measure whether people are better off; inequality measures the gap. Everyone climbed, the top climbed faster.'},
+{q:'What does “routine” mean here?',o:['Boring or low-skilled work','Work that follows clear, repeatable rules, which a computer can be programmed to do','Work done at the same time every day'],a:1,e:'Routine means rule-following: filing, bookkeeping, assembly. Some routine jobs needed real skill; what mattered is that the rules could be written down for a computer.'},
+{q:'Roughly what share of US jobs were in the middle-paid groups in 1979, and in 2012?',o:['About 30%, then 20%','About 60%, then 46%','About 80%, then 70%'],a:1,e:'Six in ten jobs in 1979; under half by 2012 (Autor 2015).'},
+{q:'In the US, where did most of that share go?',o:['Into low-paid service work','Into unemployment','Into managers and professionals'],a:2,e:'Managers and professionals grew from 29% to 45% of jobs since 1983, while low-paid service work barely changed its share. The middle mostly shrank upwards.'},
+{q:'Did computers squeeze middle-class pay?',o:['Yes, clearly','It’s unclear: the evidence on pay is much weaker than on job numbers','No, middle pay rose faster than any other group'],a:1,e:'Our confidence is 65 that computers shrank the number of middle jobs, but only 25 that they squeezed middle pay.'},
+{q:'Who paid most for the shrinking middle?',o:['Mostly the people already in those jobs, who lost most of their earnings','Nobody: everyone moved up','Partly the lowest-paid people in those jobs, and partly the next generation, who never got those jobs'],a:2,e:'People already in the jobs lost little on average, but the lowest-paid among them lost more. Many less-educated young men who would once have taken those jobs ended up not working at all.'},
+{q:'Why is this useful for the AI chapter?',o:['It shows technology never causes harm','It went fairly right because people could move up, and AI may target the better-paid work they moved up into','It shows AI will affect exactly the same jobs as computers'],a:1,e:'It’s a transition that went fairly right on average: slow, spread out, and mostly absorbed by people moving up. That escape route may be what AI narrows. A question, not a finding.'}]}
+,{k:'What it tells us, and what to watch',h:'Is AI repeating the pattern?',f:()=>`<p>Three lessons from the computer era for the project:</p>
+<ul class="plain"><li><b>Pace and spread matter.</b> Slow and spread out went fairly well; fast and concentrated (the China shock) went badly.</li>
+<li><b>The cost lands on whoever is arriving.</b> The jobs shrank mostly because young people stopped getting them.</li>
+<li><b>The way out was up.</b> People moved into better-paid thinking work, which is what AI now targets.</li></ul>
+<p>So for each lesson there’s a tracker on the Monitor, with what we’d expect to see if AI follows the pattern, and what it shows now. Yearly averages, 2026 to date.</p>
+
+<div class="watch"><h3>Are young workers in AI-exposed jobs losing ground? <span class="verdict v-yes">Yes, so far</span></h3>
+${mini([{n:'Most exposed',c:C.down,p:[[2022,96.2],[2023,98.7],[2024,95.9],[2025,92.0],[2026,88.8]]},{n:'Least exposed',c:C.up,p:[[2022,95.6],[2023,104.8],[2024,108.9],[2025,109.7],[2026,109.7]]}],85,115,'')}
+<dl><dt>Expect</dt><dd>Young people in exposed jobs fall behind young people in other jobs, as the entry route narrows.</dd><dt>Now</dt><dd>The gap has opened every year since 2023: about 21 points. The pattern fits; AI as the cause is unproven.</dd></dl>
+<p class="hn">Employment of 22–25-year-olds, November 2022 = 100. Stanford Digital Economy Lab, Canaries, from ADP payroll data <span class="grade">C</span></p></div>
+
+<div class="watch"><h3>Is the entry door closing? <span class="verdict v-some">Slowly</span></h3>
+${mini([{n:'New graduates, 20–24',c:C.down,p:[[2019,5.3],[2022,5.8],[2023,5.6],[2024,6.1],[2025,6.6],[2026,6.9]]},{n:'Graduates 25+',c:C.grey,p:[[2019,2.3],[2022,2.6],[2023,2.2],[2024,2.3],[2025,2.7],[2026,3.0]]}],0,8,'%')}
+<dl><dt>Expect</dt><dd>Unemployment for new graduates rises faster than for older graduates.</dd><dt>Now</dt><dd>The gap has widened from 3.0 points (2019) to 3.9. Real, but small so far, and a cooling job market also hits newcomers first.</dd></dl>
+<p class="hn">US unemployment, bachelor’s graduates, 12-month average. Bureau of Labor Statistics via FRED. Official data.</p></div>
+
+<div class="watch"><h3>Is the way up still open? <span class="verdict v-some">Stalled, too early to say</span></h3>
+${mini([{n:'Managers & professionals',c:C.up,p:[[2015,38.4],[2018,40.0],[2021,43.3],[2024,45.1],[2026,45.1]]}],35,50,'%')}
+<dl><dt>Expect</dt><dd>If AI repeats the computer era, this share keeps rising. If AI takes the work people moved up into, it stalls or falls.</dd><dt>Now</dt><dd>Flat since 2024, after rising for 40 years. Two years is noise as easily as signal. <b>Not on the Monitor yet</b>: it would be a good new tracker.</dd></dl>
+<p class="hn">Share of US jobs. Current Population Survey via FRED. Official data.</p></div>
+
+<div class="watch"><h3>Are people who lose work getting stuck? <span class="verdict v-some">Rising, cause unclear</span></h3>
+${mini([{n:'Out of work 27+ weeks',c:C.down,p:[[2019,21.2],[2022,21.9],[2023,19.3],[2024,21.4],[2025,23.2],[2026,26.4]]}],15,30,'%')}
+<dl><dt>Expect</dt><dd>If displaced people can’t move into new work, more of the unemployed stay out of work for longer.</dd><dt>Now</dt><dd>Up from about a fifth to over a quarter of the unemployed since 2023. Many things drive this, not only AI.</dd></dl>
+<p class="hn">Share of unemployed people out of work 27 weeks or more. Bureau of Labor Statistics via FRED. Official data.</p></div>
+
+<div class="watch"><h3>How fast is it moving? <span class="verdict v-yes">More users than computers had at the same age</span></h3>
+<dl><dt>Expect</dt><dd>The computer shift took decades. The lesson says speed is what turns a manageable change into a damaging one.</dd><dt>Now</dt><dd>About three years after ChatGPT, roughly four in ten US workers say they use AI for their job. Three years after the IBM PC, about one in four used a computer at work. Businesses are slower: the share using AI went from 17% to about 25% in a year (November 2025 to November 2026). Counting users says nothing about how much of the work AI does.</dd></dl>
+<p class="hn">Workers: Bick, Blandin &amp; Deming, Real-Time Population Survey, via FRED (graded B for the level, C for “faster”). Computers: Current Population Survey, 1984. Businesses: US Census Bureau, Business Trends and Outlook Survey (experimental). Official data.</p></div>
+
+<div class="key">Reading them together: the first sign of the computer-era pattern (young people not getting in) is showing; the way up hasn’t closed, but has stopped widening; and it’s moving faster. None of this shows AI is the cause yet. It’s what to keep watching.</div>
+<p class="src">All five live on the ${A('../','Dark Interval Monitor')} except “Is the way up still open?”. Figures as of the 5 December refresh.</p>`}
+];
+
+let i=0;try{i=+localStorage.getItem('di-jobs-i')||0}catch(e){}
+const card=document.getElementById('card'),back=document.getElementById('back'),next=document.getElementById('next');
+function render(){
+  const cs=getComputedStyle(card);W=Math.min(720,Math.round(card.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)));
+  CARDS.forEach(c=>{if(c.f)c.b=c.f()});
+  i=Math.max(0,Math.min(CARDS.length-1,i));const c=CARDS[i];
+  let body=c.b||'';
+  if(c.quiz)body=`<p class="count" id="score"></p>`+c.quiz.map((x,qi)=>`<div class="q" data-q="${qi}"><p>${qi+1}. ${x.q}</p><div class="opts">${x.o.map((o,oi)=>[Math.random(),oi,o]).sort((a,b)=>a[0]-b[0]).map(([,oi,o])=>`<button type="button" class="opt" data-o="${oi}">${o}</button>`).join('')}</div><div class="a"></div></div>`).join('');
+  card.innerHTML=`<p class="kick">${c.k}</p><h2>${c.h}</h2>${body}`;
+  if(c.quiz){const sc=card.querySelector('#score');const upd=()=>{const done=card.querySelectorAll('.q.done').length,right=card.querySelectorAll('.q.right').length;sc.textContent=done?`${right} of ${done} right so far`+(done===c.quiz.length?' · tap “Start again” to retry':''):'Pick one answer for each question.'};upd();
+    card.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const q=b.closest('.q');if(q.classList.contains('done'))return;const x=c.quiz[+q.dataset.q],pick=+b.dataset.o,ok=pick===x.a;
+      q.classList.add('done','open',ok?'right':'wrong');q.querySelectorAll('.opt').forEach(o=>{o.disabled=true;if(+o.dataset.o===x.a)o.classList.add('yes');});if(!ok)b.classList.add('no');
+      q.querySelector('.a').innerHTML=`<b>${ok?'Right.':'Not quite.'}</b> ${x.e}`;upd();});}
+  document.getElementById('count').textContent=`${i+1} of ${CARDS.length}`;
+  document.getElementById('prog').style.width=((i+1)/CARDS.length*100)+'%';
+  back.disabled=i===0;next.textContent=i===CARDS.length-1?'Start again':'Next →';
+  try{localStorage.setItem('di-jobs-i',i)}catch(e){}
+}
+back.onclick=()=>{i--;render();scrollTo(0,0)};
+next.onclick=()=>{i=i===CARDS.length-1?0:i+1;render();scrollTo(0,0)};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft'&&!back.disabled)back.click()});
+let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;render()}});
+render();
+}
+</script>
+</body>
+</html>

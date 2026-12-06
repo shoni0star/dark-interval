@@ -165,6 +165,9 @@ def btos():
     old = series(book("AI Core Questions.xlsx")["National Estimates"], "7")
     return {"Any business function (from late 2025)": new, "Producing goods or services (to 2025)": old}
 gauge("btos", btos)
+# Bick, Blandin & Deming's Real-Time Population Survey (St. Louis Fed, via FRED): share of US adults 18-64 using generative AI, %, quarterly.
+# Self-reported, online panel; 2024 waves reweighted up 5-6 points in 2025 (appraisals.md, graded B for the level).
+gauge("rps", lambda: {"Workers, for their job": fred("RPSGENAIUSAGESHAREWORK", "2024-01-01"), "All adults, any use": fred("RPSGENAIUSAGESHAREALL", "2024-01-01")})
 
 # Ch9. METR time horizon: the length of task (in skilled-human minutes) the best model finishes half the time.
 def metr():
