@@ -423,6 +423,6 @@ let term=null;
 const load=()=>{term=T[cur()];const s=document.createElement("script");s.src="https://giscus.app/client.js";s.async=true;s.crossOrigin="anonymous";
 const a={"data-repo":"shoni0star/dark-interval","data-repo-id":"R_kgDOWIWHaw","data-category":"Announcements","data-category-id":"DIC_kwDOWIWHa84DMzZA","data-mapping":"specific","data-term":term,"data-strict":"1","data-reactions-enabled":"1","data-emit-metadata":"0","data-input-position":"top","data-theme":"transparent_dark","data-lang":"en","data-loading":"lazy"};
 for(const k in a)s.setAttribute(k,a[k]);document.getElementById("giscus").appendChild(s)};
-const sw=()=>{const t=T[cur()];if(t===term)return;term=t;const f=document.querySelector("iframe.giscus-frame");if(f)f.contentWindow.postMessage({giscus:{setConfig:{term:t}}},"https://giscus.app")};
+const sw=()=>{const t=T[cur()];if(t===term)return;const g=document.getElementById("giscus");g.innerHTML="";load()};
 load();addEventListener("hashchange",sw);})();
 </script>
