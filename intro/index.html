@@ -23,10 +23,21 @@
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.7 Inter,system-ui,sans-serif}
-.top{max-width:760px;margin:0 auto;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;font:500 15px 'Space Grotesk',sans-serif}
-.top a{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
-.top a.mon{color:var(--cy)}
-.top img{width:26px;height:26px}
+.top{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--rule);padding:10px max(5vw,16px);display:flex;align-items:center;gap:14px;font:500 14px Inter,sans-serif}
+.top .brand{display:flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font:700 15px "Space Grotesk",sans-serif;margin-right:auto;flex:none}
+.top img{width:24px;height:24px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;color:var(--mute);text-decoration:none;padding:7px 12px;border-radius:999px;border:1px solid var(--rule)}
+.tabs a:hover{color:var(--ink)}.tabs a[aria-current=page]{color:var(--bg);background:var(--cy);border-color:var(--cy)}
+@media (max-width:640px){.top .brand span{display:none}.top{gap:10px}}
+html{scroll-padding-top:70px}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
+.foot{border-top:1px solid var(--rule);margin-top:20px;font-size:16px;line-height:1.55}.foot .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:28px}
+.foot h4{font:700 13px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+.foot ul{list-style:none;margin:0;padding:0}.foot li{margin:0 0 7px;font-size:14px}.foot a{color:var(--ink);text-decoration:none}.foot a:hover{color:var(--cy)}
+.fname{font:700 19px "Space Grotesk",sans-serif;color:var(--ink);margin:0 0 6px}.fmis{color:var(--cy);font:500 15px/1.45 "Space Grotesk",sans-serif;margin:0 0 12px}.fabout{font-size:13px;color:var(--mute);margin:0;max-width:42ch}
+.fbase{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:14px;font-size:12px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 18px}
+@media (max-width:760px){.foot .wrap{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
 main{max-width:760px;margin:0 auto;padding:24px 22px 40px}
 h1{font:700 clamp(36px,7vw,56px)/1.08 'Space Grotesk',sans-serif;letter-spacing:-1px;margin:28px 0 14px}
 .sub{font:500 clamp(19px,3vw,23px)/1.4 'Space Grotesk',sans-serif;color:var(--cy);margin:0 0 40px}
@@ -58,7 +69,7 @@ sup a{text-decoration:none;font-size:13px;padding:0 2px}
 </style>
 </head>
 <body>
-<nav class="top"><a href="../"><img src="../favicon.svg" alt="">The Dark Interval</a><a class="mon" href="../">Monitor →</a></nav>
+<nav class="top"><a class="brand" href="../"><img src="../favicon.svg" alt=""><span>The Dark Interval</span></a><span class="tabs"><a href="./" aria-current="page">Intro</a><a href="../">Monitor</a><a href="../#beliefs">Reasoning</a><a href="../#solutions">Solutions</a><a href="../#sources">Sources</a><a href="../#chapters">Chapters</a></span></nav>
 <main>
 <h1>The Dark Interval Project</h1>
 <p class="sub">Learning from past technological revolutions to guide us through the current one</p>
@@ -131,6 +142,13 @@ sup a{text-decoration:none;font-size:13px;padding:0 2px}
 
 <div class="talk"><h2>Discussion</h2><p>Comments here are public and need a free GitHub account. No account, or spotted a gap or an error? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfW44lTxt1vMr8QpNKxJRJg3X9QZ_Ll-EYe_yWV39p49XMeog/viewform" target="_blank" rel="noopener">Suggest a source, correction or comment</a>.</p><div id="giscus"></div><script>(function(){const s=document.createElement("script");s.src="https://giscus.app/client.js";s.async=true;s.crossOrigin="anonymous";const a={"data-repo":"shoni0star/dark-interval","data-repo-id":"R_kgDOWIWHaw","data-category":"Announcements","data-category-id":"DIC_kwDOWIWHa84DMzZA","data-mapping":"specific","data-term":"Intro","data-strict":"1","data-reactions-enabled":"1","data-emit-metadata":"0","data-input-position":"top","data-theme":"transparent_dark","data-lang":"en","data-loading":"lazy"};for(const k in a)s.setAttribute(k,a[k]);document.getElementById("giscus").appendChild(s)})();</script></div>
 </main>
+<footer class="band foot"><div class="wrap">
+<div class="fbrand"><p class="fname">The Dark Interval Project</p><p class="fmis">Learning from past technological revolutions to guide us through the current one.</p><p class="fabout">An independent research project. The research is done in the open: every claim carries a confidence level, and every source is graded for reliability.</p></div>
+<div><h4>Explore</h4><ul><li><a href="./">Introduction</a></li><li><a href="../#monitor">Monitor</a></li><li><a href="../#beliefs">Reasoning</a></li><li><a href="../#solutions">Solutions</a></li><li><a href="../#sources">Sources</a></li><li><a href="../#chapters">Chapters</a></li></ul></div>
+<div><h4>Learn</h4><ul><li><a href="../learn-jobs/" target="_blank" rel="noopener">Which jobs did computers take?</a></li><li><a href="../learn/" target="_blank" rel="noopener">Machines and riots</a></li></ul></div>
+<div><h4>Take part</h4><ul><li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfW44lTxt1vMr8QpNKxJRJg3X9QZ_Ll-EYe_yWV39p49XMeog/viewform" target="_blank" rel="noopener">Suggest a source or correction</a></li><li><a href="https://x.com/humancentricfut" target="_blank" rel="noopener">Follow on X</a></li></ul></div>
+<div class="fbase"><span>© 2026 The Dark Interval Project</span><span>darkinterval.org</span><span>Gauges use public data, name their source, and are checked for updates daily.</span></div>
+</div></footer>
 <script>document.querySelectorAll('main a[href^="http"]').forEach(a=>{a.target="_blank";a.rel="noopener"})</script>
 </body>
 </html>
