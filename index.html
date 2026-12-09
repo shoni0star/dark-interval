@@ -234,7 +234,7 @@ a.lvlink{color:inherit;text-decoration:none;transition:border-color .15s}a.lvlin
   <div class="tw"><table class="tally"><thead><tr><th>Date</th><th>Sources</th><th>Read in full</th><th>Abstract</th><th>Summary</th><th>To check</th><th>Primary</th></tr></thead><tbody><tr><td>6 Dec 2026</td><td>~284</td><td>~120</td><td>~81</td><td>~45</td><td>~32</td><td>4</td></tr><tr><td>5 Dec 2026</td><td>~265</td><td>~110</td><td>~72</td><td>~45</td><td>~32</td><td>4</td></tr><tr><td>4 Dec 2026</td><td>~225</td><td>~100</td><td>~68</td><td>~27</td><td>~30</td><td>2</td></tr><tr><td>3 Dec 2026</td><td>~119</td><td>~10</td><td>~65</td><td>~15</td><td>~30</td><td>2</td></tr></tbody></table></div>
   <p class="note" style="margin-top:10px">111 papers and datasets are now graded A–D for reliability (some graded separately for an effect's direction and its size). Gaps: every chapter now has an overview pass with its key papers graded, but coverage is deliberately thin (5–12 papers each); and there are few first-hand sources (letters, diaries, newspapers) for any chapter.</p></div>
 </section>
-<div id="talk" class="sec talk"><h2>Discussion</h2><p class="sub">Comments on this page are public and need a free GitHub account. No account, or have a study we’ve missed or a grade you think is wrong? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfW44lTxt1vMr8QpNKxJRJg3X9QZ_Ll-EYe_yWV39p49XMeog/viewform" target="_blank" rel="noopener">Suggest a source or correction</a>.</p><div id="giscus"></div></div>
+<div id="talk" class="sec talk"><h2>Discussion</h2><p class="sub">Comments are public and need no account. Each tab has its own thread. Have a study we’ve missed or a grade you think is wrong? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfW44lTxt1vMr8QpNKxJRJg3X9QZ_Ll-EYe_yWV39p49XMeog/viewform" target="_blank" rel="noopener">Suggest a source or correction</a>.</p><div class="dic" id="dic"></div></div>
 </div></div>
 <footer class="band foot"><div class="wrap">
 <div class="fbrand"><p class="fname">The Dark Interval Project</p><p class="fmis">Learning from past technological revolutions to guide us through the current one.</p><p class="fabout">An independent research project. The research is done in the open: every claim carries a confidence level, and every source is graded for reliability.</p></div>
@@ -440,14 +440,11 @@ addEventListener("hashchange",()=>setTimeout(goG,50));
 
 }
 </script>
+<script src="comments.js"></script>
 <script>
-(function(){const T={Mon:"Monitor",Bel:"Reasoning",Sol:"Solutions",Src:"Sources",Ch:"Chapters",Ask:"Monitor"};
+(function(){const T={"Mon": "monitor", "Bel": "reasoning", "Sol": "solutions", "Src": "sources", "Ch": "chapters", "Ask": "monitor"};
 const cur=()=>{const h=location.hash;return h==="#beliefs"?"Bel":h==="#solutions"?"Sol":h==="#sources"?"Src":h==="#chapters"?"Ch":"Mon"};
-let term=null;
-const load=()=>{term=T[cur()];const s=document.createElement("script");s.src="https://giscus.app/client.js";s.async=true;s.crossOrigin="anonymous";
-const a={"data-repo":"shoni0star/dark-interval","data-repo-id":"R_kgDOWIWHaw","data-category":"Announcements","data-category-id":"DIC_kwDOWIWHa84DMzZA","data-mapping":"specific","data-term":term,"data-strict":"1","data-reactions-enabled":"1","data-emit-metadata":"0","data-input-position":"top","data-theme":"transparent_dark","data-lang":"en","data-loading":"lazy"};
-for(const k in a)s.setAttribute(k,a[k]);document.getElementById("giscus").appendChild(s)};
-const sw=()=>{const t=T[cur()];if(t===term)return;const g=document.getElementById("giscus");g.innerHTML="";load()};
-load();addEventListener("hashchange",sw);})();
+const el=document.getElementById("dic");const go=()=>{const t=T[cur()];if(el.dataset.thread!==t)DIC.load(el,t)};
+go();addEventListener("hashchange",go);})();
 </script>
 <script data-goatcounter="https://darkinterval.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
