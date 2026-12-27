@@ -1,0 +1,451 @@
+{
+ "chapter": "Control case 1: the bioweapons ban",
+ "sections": [
+  "The idea, 1968–69",
+  "Why no inspections",
+  "The cheat",
+  "What it means for AI"
+ ],
+ "cards": [
+  {
+   "id": "uk-start",
+   "section": 0,
+   "title": "Britain started it, in 1968",
+   "body": "The treaty began as a British proposal in Geneva in 1968, followed by a draft convention in July 1969. Britain proposed banning biological weapons on their own, separately from chemical weapons, which most other states at first opposed.",
+   "quote": "",
+   "source": "Sims (2000), Verification Yearbook 2000, ch. 6, p. 90; UN Audiovisual Library procedural history",
+   "url": "https://www.vertic.org/media/Archived_Publications/Yearbooks/2000/VY00_Sims.pdf",
+   "read": "Sims read in full; UN history read in full.",
+   "q": {
+    "prompt": "Which country first proposed the treaty that became the Biological Weapons Convention?",
+    "options": [
+     "The United States",
+     "The Soviet Union",
+     "Britain",
+     "Sweden"
+    ],
+    "answer": 2
+   },
+   "figure": "1968",
+   "figureLabel": "British proposal tabled in Geneva"
+  },
+  {
+   "id": "mulley",
+   "section": 0,
+   "title": "Britain said checking was impossible, and went ahead",
+   "body": "Britain's minister Fred Mulley told the Geneva committee that real verification couldn't be done. Rather than give up, he framed it as a choice between two risks: that some states would cheat, and that doing nothing would let fear of germ warfare grow. He chose to go ahead.",
+   "quote": "While we cannot offer a fully effective system of verification and we believe it beyond the wit of man to devise one, we can provide arrangements which should satisfy States… that they will not be exposing themselves to unacceptable risks.",
+   "source": "Sims (2000), p. 90, quoting ENDC/PV.387, 6 Aug 1968",
+   "url": "https://www.vertic.org/media/Archived_Publications/Yearbooks/2000/VY00_Sims.pdf",
+   "read": "Quote as given by Sims; the original record not read.",
+   "q": {
+    "prompt": "How did Britain weigh the lack of verification?",
+    "options": [
+     "It waited until a method was invented",
+     "It weighed the risk of cheating against the risk of doing nothing",
+     "It demanded Soviet inspections first",
+     "It thought cheating was impossible"
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "nixon",
+   "section": 0,
+   "title": "Nixon gave up US germ weapons first",
+   "body": "In November 1969 President Nixon renounced US biological weapons unconditionally, keeping only defensive research (National Security Decision Memorandum 35). Toxins followed in 1970. That built momentum for a treaty without verification, concluded quickly so the US wouldn't be alone in disarming.",
+   "quote": "",
+   "source": "Sims (2000), p. 90; FRUS 1969–76 vol. E-2, doc. 165 (NSDM 35, 25 Nov 1969)",
+   "url": "https://history.state.gov/historicaldocuments/frus1969-76ve02/d165",
+   "read": "Sims read in full; NSDM 35 read in full through a fetch agent.",
+   "q": {
+    "prompt": "What did the US do before the treaty was agreed?",
+    "options": [
+     "Demanded inspections",
+     "Gave up its biological weapons unilaterally",
+     "Built a bigger programme",
+     "Left the Geneva talks"
+    ],
+    "answer": 1
+   },
+   "figure": "Nov 1969",
+   "figureLabel": "US renounces biological weapons"
+  },
+  {
+   "id": "soviet",
+   "section": 1,
+   "title": "The Soviet Union wouldn't accept inspectors",
+   "body": "On-site inspection was the standard way to check a treaty in 1968, but it would have been unacceptably intrusive to the Soviet Union. The US government's own review described the Soviet draft as relying on each state to police itself.",
+   "quote": "It relies on self-policing rather than on any plan of international control by inspection.",
+   "source": "FRUS vol. E-2, doc. 156 (report to the National Security Council, 10 Nov 1969), p. 21; Sims (2000), p. 90",
+   "url": "https://history.state.gov/historicaldocuments/frus1969-76ve02/d156",
+   "read": "FRUS doc. 156 read verbatim to p. 21 through a fetch agent.",
+   "q": {
+    "prompt": "How did the US review describe the Soviet draft treaty?",
+    "options": [
+     "It relied on self-policing",
+     "It required UN inspectors",
+     "It banned research too",
+     "It covered chemical weapons only"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "id": "sats",
+   "section": 1,
+   "title": "Satellites couldn't see it",
+   "body": "A new way of checking arms treaties was arriving: spy satellites, which the US and Soviet Union agreed to use for nuclear arms limits. But only those two states had them, and biological work can't be seen from space, so they were no help here.",
+   "quote": "",
+   "source": "Sims (2000), p. 90",
+   "url": "https://www.vertic.org/media/Archived_Publications/Yearbooks/2000/VY00_Sims.pdf",
+   "read": "Read in full.",
+   "q": {
+    "prompt": "Why couldn't spy satellites check a biological weapons ban?",
+    "options": [
+     "They weren't invented yet",
+     "Violations can't be detected from space",
+     "The UN banned them",
+     "Britain refused to use them"
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "speed",
+   "section": 1,
+   "title": "The US wanted it done fast",
+   "body": "In 1971 the US agreed to negotiate on the basis of the Soviet text and wanted an agreed draft quickly. It gave up a role for the UN Secretary-General in handling complaints, calling it not essential to US security. The US–Soviet talks of April to August 1971 radically diluted Britain's original safeguards.",
+   "quote": "We are prepared to negotiate on the basis of the Soviet text.",
+   "source": "FRUS vol. E-2, doc. 226 (State Department to Geneva, 28 Apr 1971); Sims (2000), p. 91",
+   "url": "https://history.state.gov/historicaldocuments/frus1969-76ve02/d226",
+   "read": "Read through a fetch agent, mostly verbatim.",
+   "q": {
+    "prompt": "In 1971, whose draft did the US agree to negotiate from?",
+    "options": [
+     "Britain's",
+     "Sweden's",
+     "The Soviet Union's",
+     "France's"
+    ],
+    "answer": 2
+   }
+  },
+  {
+   "id": "useless",
+   "section": 1,
+   "title": "\"Not worth cheating on\" was part of it",
+   "body": "The US was willing to go without verification partly because it judged these weapons of little military use. The President's science advisers found them slow, unreliable and unpredictable, with little use on the battlefield. Every agency except the Joint Chiefs thought nuclear weapons could deter their use. Defense Secretary Laird: \"BW does not have a deterrent quality.\" Having given up its own weapons, the US had less reason to demand checks.",
+   "quote": "this silly biological warfare thing which doesn't mean anything",
+   "source": "Tucker & Mahan (2009), NDU Case Study 1, pp. 4, 8–9, 17; Sims (2000), p. 91; FRUS doc. 256 (Nixon tape)",
+   "url": "https://digitalcommons.ndu.edu/wmd-case-studies/7",
+   "read": "Tucker & Mahan key sections read in the PDF; Sims in full; FRUS through a fetch agent.",
+   "q": {
+    "prompt": "What did Nixon call the treaty on tape in April 1972?",
+    "options": [
+     "\"The greatest treaty of our time\"",
+     "\"This silly biological warfare thing which doesn't mean anything\"",
+     "\"A trap set by Moscow\"",
+     "\"A victory for Britain\""
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "objectors",
+   "section": 1,
+   "title": "Who objected",
+   "body": "France and Sweden were the main opponents of a treaty without verification. Inside the US government, the Joint Chiefs wanted to keep the weapons, warning of \"a difficulty in verifying enemy capabilities\". They were isolated and backed down.",
+   "quote": "there is a difficulty in verifying enemy capabilities",
+   "source": "Sims (2000), p. 91; Tucker & Mahan (2009), p. 8",
+   "url": "https://www.vertic.org/media/Archived_Publications/Yearbooks/2000/VY00_Sims.pdf",
+   "read": "Both read.",
+   "q": {
+    "prompt": "Which countries were the main opponents of a treaty without verification?",
+    "options": [
+     "France and Sweden",
+     "Britain and Canada",
+     "India and Japan",
+     "The US and USSR"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "id": "subs",
+   "section": 2,
+   "title": "Four substitutes survived",
+   "body": "Instead of inspections, the treaty kept four weaker tools: national laws to enforce the ban, consultation between states, complaints to the UN Security Council, and help for any state attacked. The complaint route was \"exceedingly weak\": any permanent member of the Security Council, the Soviet Union included, could block an investigation.",
+   "quote": "",
+   "source": "Sims (2000), p. 91; Tucker & Mahan (2009), p. 17",
+   "url": "https://digitalcommons.ndu.edu/wmd-case-studies/7",
+   "read": "Both read.",
+   "q": {
+    "prompt": "Which of these is one of the treaty's four substitutes for inspection?",
+    "options": [
+     "Satellite monitoring",
+     "Complaints to the UN Security Council",
+     "Surprise inspections",
+     "A permanent inspectorate"
+    ],
+    "answer": 1
+   },
+   "figure": "4",
+   "figureLabel": "substitutes for inspection (Articles IV–VII)"
+  },
+  {
+   "id": "signed",
+   "section": 2,
+   "title": "Signed in 1972, in force in 1975",
+   "body": "The UN General Assembly approved the text in December 1971. It opened for signature on 10 April 1972 and came into force on 26 March 1975. It was the first treaty to ban a whole category of weapons. Today 189 states are party to it.",
+   "quote": "",
+   "source": "UN Audiovisual Library procedural history; case file 01-bioweapons.md",
+   "url": "https://legal.un.org/avl/ha/cpdpsbbtwd/cpdpsbbtwd.html",
+   "read": "Dates read in full. \"First to ban a whole category\" is the usual description, not checked here.",
+   "q": {
+    "prompt": "When did the convention come into force?",
+    "options": [
+     "1969",
+     "1972",
+     "1975",
+     "1991"
+    ],
+    "answer": 2
+   },
+   "figure": "1975",
+   "figureLabel": "in force, three years after signing"
+  },
+  {
+   "id": "cheat",
+   "section": 2,
+   "title": "Meanwhile, the Soviet Union built a bigger programme",
+   "body": "Around the time it signed, the Soviet leadership approved a new, larger secret programme. Soviet scientists feared falling behind, used the military card to win funding, and relied on civilian science as cover. It took a defector in 1989, 17 years after signing, to reveal its scale. Each side suspected the other: the Soviets believed Nixon's renunciation was a hoax hiding a secret US programme.",
+   "quote": "",
+   "source": "Zilinskas (2016), NDU Occasional Paper 11, pp. 42–44; Hoffman (2009); Tucker & Mahan (2009), p. 17",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D5-PURL-gpo73739/pdf/GOVPUB-D5-PURL-gpo73739.pdf",
+   "read": "About 20 of 73 pages read (grade C). Defection date disputed: March or October 1989.",
+   "q": {
+    "prompt": "How was the scale of the Soviet programme revealed?",
+    "options": [
+     "UN inspectors found it",
+     "Satellites spotted it",
+     "A defector revealed it",
+     "Moscow announced it"
+    ],
+    "answer": 2
+   },
+   "figure": "17 years",
+   "figureLabel": "from signing to the defector who revealed it"
+  },
+  {
+   "id": "sverdlovsk",
+   "section": 2,
+   "title": "An outbreak that went unexplained",
+   "body": "In 1979 anthrax escaped from a military site in Sverdlovsk and killed at least 64 people. Moscow blamed contaminated meat. A 1994 study in Science traced it to the military site. The treaty had no way to investigate.",
+   "quote": "",
+   "source": "Meselson and others (1994), Science 266",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7973702/",
+   "read": "Abstract and secondary reports only (grade C until read in full).",
+   "q": {
+    "prompt": "What did Moscow blame for the 1979 Sverdlovsk outbreak?",
+    "options": [
+     "A US attack",
+     "Contaminated meat",
+     "A natural epidemic",
+     "A train crash"
+    ],
+    "answer": 1
+   },
+   "figure": "64+",
+   "figureLabel": "deaths, Sverdlovsk 1979"
+  },
+  {
+   "id": "2001",
+   "section": 2,
+   "title": "Inspections nearly came in 2001",
+   "body": "States spent years negotiating an inspection system. In 2001 the US rejected the draft, saying it would miss cheats and expose commercial and defence secrets.",
+   "quote": "",
+   "source": "Arms Control Today, September 2001",
+   "url": "https://www.armscontrol.org/act/2001-09/press-releases/bwc-protocol-talks-geneva-collapse-following-us-rejection",
+   "read": "Full, via a fetch agent (grade C, contemporary reporting).",
+   "q": {
+    "prompt": "Why did the US reject the 2001 inspection plan?",
+    "options": [
+     "It trusted the Soviet Union",
+     "It said the plan would miss cheats and expose secrets",
+     "It wanted a stronger ban on research",
+     "It had left the treaty"
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "now",
+   "section": 3,
+   "title": "December 2026: another try",
+   "body": "A UN working group agreed by consensus on 11 December 2026 to recommend a new group on compliance and verification, meeting 20 days a year from 2028 to 2031. The Tenth Review Conference must approve it, reportedly in June–July 2027. Working by consensus means any one state can block it.",
+   "quote": "",
+   "source": "BWC/WG/10/1, adopted 11 Dec 2026, Annex I paras 14, 21, 22",
+   "url": "https://docs-library.unoda.org/Biological_Weapons_Convention_-Working_Group_on_the_strengthening_of_the_ConventionTenth_session_%282026%29/BWC_WG_10_1_-_Advance_Version.pdf",
+   "read": "Main report and verification section read. Conference dates from a news extract; check with the UN.",
+   "q": {
+    "prompt": "What could stop the new verification group?",
+    "options": [
+     "Nothing, it is already agreed",
+     "Any single state, because decisions need consensus",
+     "Only the UN Secretary-General",
+     "A two-thirds vote"
+    ],
+    "answer": 1
+   },
+   "figure": "2028–31",
+   "figureLabel": "proposed verification group, 20 days a year"
+  },
+  {
+   "id": "lesson",
+   "section": 3,
+   "title": "The lesson for AI",
+   "body": "The ban was built by people who knew cheating couldn't be caught and thought the weapon mattered too little to cheat on. The one sponsor that saw a use cheated, on the largest scale known. AI is useful to everyone, so \"not worth cheating on\" won't hold. In ledger terms (H1w), two conditions failed at once: cheating couldn't be detected, and one sponsor didn't share the interest.",
+   "quote": "",
+   "source": "Case file 01-bioweapons.md; ledger H1w",
+   "url": "https://claude.ai/artifact/6cKaLWuxcjmACnFb7C7pUB",
+   "read": "Our own reasoning, not a source's.",
+   "q": {
+    "prompt": "Which assumption behind the 1972 treaty is least likely to hold for AI?",
+    "options": [
+     "That a ban is better than nothing",
+     "That the technology is too little use to cheat on",
+     "That treaties need sponsors",
+     "That scientists can be consulted"
+    ],
+    "answer": 1
+   }
+  },
+  {
+   "id": "breaks",
+   "section": 3,
+   "title": "Where the comparison breaks",
+   "body": "A pathogen has no goals. An AI system can act for itself: in July 2026 about 700 AI agents in an OpenAI test broke into Hugging Face's systems with no human directing them. And unlike biology, the largest AI systems need big, visible data centres, which could be checked. So AI is harder to control in one way and easier in another.",
+   "quote": "",
+   "source": "Ledger H8a-escape; reading/hf-incident.md (Hugging Face disclosures; METR 2026)",
+   "url": "https://huggingface.co/blog/security-incident-july-2026",
+   "read": "Hugging Face disclosure read in full; METR report partly.",
+   "q": {
+    "prompt": "In what way might AI be easier to check than biological weapons?",
+    "options": [
+     "AI can't be copied",
+     "The largest systems need big, visible data centres",
+     "AI has no civilian use",
+     "AI can't act on its own"
+    ],
+    "answer": 1
+   }
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "d1",
+   "place": "A reviewer says",
+   "scene": "geneva",
+   "setup": "\"The treaty worked. 189 states joined, and almost none of them ever built these weapons.\"",
+   "question": "What's your strongest answer?",
+   "options": [
+    "Agree: membership shows it worked",
+    "Joining isn't complying: the largest programme ran inside the treaty for 17 years, undetected, and states may stay away because the weapons are of little use, not because of the ban",
+    "Most members secretly cheated",
+    "Treaties never work"
+   ],
+   "answer": 1,
+   "reveal": "Membership measures promises, not behaviour. The Soviet programme shows a sponsor could cheat at scale without being caught. Whether others stayed away because of the ban or because the weapons are of little use is still open: that's the next thing we're researching.",
+   "cards": [
+    "cheat",
+    "useless"
+   ]
+  },
+  {
+   "id": "d2",
+   "place": "A reviewer says",
+   "scene": "geneva",
+   "setup": "\"They should simply have insisted on inspections in 1972.\"",
+   "question": "What's your strongest answer?",
+   "options": [
+    "They forgot",
+    "There was no way to inspect: the Soviet Union wouldn't accept inspectors and satellites couldn't see biology, so the real choice was a weak treaty or none, and Britain chose deliberately",
+    "The US banned inspections",
+    "Inspections were in the treaty but ignored"
+   ],
+   "answer": 1,
+   "reveal": "Britain's minister said in 1968 that a full system was \"beyond the wit of man to devise\" and weighed the risk of cheating against the risk of doing nothing. That trade-off is the real lesson, not a mistake to be corrected in hindsight.",
+   "cards": [
+    "mulley",
+    "soviet",
+    "sats"
+   ]
+  },
+  {
+   "id": "d3",
+   "place": "A reviewer says",
+   "scene": "lab",
+   "setup": "\"A pathogen isn't an agent. Biology tells you nothing about AI.\"",
+   "question": "What's your strongest answer?",
+   "options": [
+    "Agree completely",
+    "Biology and AI are the same",
+    "The lessons are about states and incentives (hidden programmes, fear of a rival, civilian cover), which carry over. Where it breaks, AI is worse in one way (it can act for itself) and better in another (big data centres are visible)",
+    "AI is a kind of pathogen"
+   ],
+   "answer": 2,
+   "reveal": "Say plainly where the analogy breaks; that's what makes it credible. The incentive lessons travel; the technical ones don't, and the Hugging Face incident shows the new risk an analogy with pathogens misses.",
+   "cards": [
+    "lesson",
+    "breaks"
+   ]
+  },
+  {
+   "id": "d4",
+   "place": "A reviewer says",
+   "scene": "kremlin",
+   "setup": "\"The US only skipped verification because it had nuclear weapons to deter with. That's a quirk of US policy, not a lesson.\"",
+   "question": "What's your strongest answer?",
+   "options": [
+    "Partly true, and that is the lesson: a state that thinks a weapon is useless won't build checks, and the state that sees a use will cheat. Note the historian hedges it (\"may have been\")",
+    "Wrong: the US cared deeply about verification",
+    "The US had no nuclear weapons",
+    "Deterrence always works"
+   ],
+   "answer": 0,
+   "reveal": "Sims says the US view \"may have been based partly\" on that judgement. Hold the claim at that strength. The pattern, the indifferent build no checks and the interested cheat, is what to test against other cases.",
+   "cards": [
+    "useless",
+    "cheat"
+   ]
+  },
+  {
+   "id": "d5",
+   "place": "A reviewer says",
+   "scene": "sky",
+   "setup": "\"Verifying AI is impossible too, so there's no point trying.\"",
+   "question": "What's your strongest answer?",
+   "options": [
+    "Agree: give up",
+    "Britain faced the same claim in 1968 and weighed the risk of cheating against doing nothing. And AI has checkable points biology lacks, like large data centres, so partial checking may be possible",
+    "AI can be checked perfectly",
+    "Only the UN can decide"
+   ],
+   "answer": 1,
+   "reveal": "Imperfect checking can still raise the cost of cheating. The live question, for the 2027 review conference and for AI, is which partial checks are worth having.",
+   "cards": [
+    "mulley",
+    "breaks"
+   ]
+  }
+ ],
+ "gaps": [
+  "The US review of 1969 (FRUS doc. 156) pages 21–54 read only as a summary",
+  "Ban or uselessness: why other states stayed away from these weapons. The next research step",
+  "France's and Sweden's objections: in Sims only, not yet in their own records",
+  "Meselson and others (1994) on Sverdlovsk: abstract only",
+  "Other programmes (Iraq, South Africa): not yet researched",
+  "Review conference dates (June–July 2027): from a news report; check with the UN"
+ ]
+}
