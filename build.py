@@ -111,6 +111,25 @@ def democracy():
     return {"Liberal democracies": s}
 gauge("democracy", democracy)
 
+# Ch5. Is a crash building? Greenwood, Hanson, Shleifer & Sorensen (2022) warning signs, US, quarterly:
+# 3-year change in debt-to-GDP by sector (BIS via FRED) and 3-year real change in share prices (OECD index / CPI) and house prices (BIS real).
+def crash():
+    def q(s):  # monthly -> quarter-start, last month of each quarter
+        o = {}
+        for d, v in s: o[d[:5] + {"01": "01", "02": "01", "03": "01", "04": "04", "05": "04", "06": "04", "07": "07", "08": "07", "09": "07", "10": "10", "11": "10", "12": "10"}[d[5:7]] + "-01"] = v
+        return sorted(o.items())
+    def ch3(s, pct):
+        s = dict(s); ks = sorted(s); out = []
+        for k in ks:
+            y, m = int(k[:4]), k[5:7]; b = f"{y-3}-{m}-01"
+            if b in s and k >= "1990-01-01": out.append([k, round((s[k] / s[b] - 1) * 100 if pct else s[k] - s[b], 1)])
+        return out
+    cpi = dict(q(fred("CPIAUCSL", "1950-01-01")))
+    shares = [(d, v / cpi[d]) for d, v in q(fred("SPASTT01USM661N", "1950-01-01")) if d in cpi]
+    return {"Business debt": ch3(fred("QUSNAM770A", "1980-01-01"), False), "Household debt": ch3(fred("QUSHAM770A", "1980-01-01"), False),
+            "Real share prices": ch3(shares, True), "Real house prices": ch3(fred("QUSR628BIS", "1980-01-01"), True)}
+gauge("crash", crash)
+
 # Ch7. Freedom of expression index, world average (V-Dem via OWID), 0–1.
 def expression():
     s = [[yr(r["Year"]), round(float(r["Freedom of expression index"]), 3)] for r in owid_csv("freedom-of-expression-index") if r["Entity"] == "World" and int(r["Year"]) >= 1975]
