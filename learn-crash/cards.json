@@ -1,0 +1,378 @@
+{
+ "chapter": "Is a crash building?",
+ "sections": [
+  "Why crashes matter",
+  "The warning sign",
+  "The US now",
+  "What it means for AI"
+ ],
+ "cards": [
+  {
+   "id": "why",
+   "section": 0,
+   "title": "Why a crash belongs in this project",
+   "body": "The project asks when the costs of a technological transition turn deadly. Financial crises are one route: a crash can turn slow hardship into a political shock. So the Monitor watches for the conditions that came before past crises.",
+   "quote": "",
+   "source": "reading/crash-signals.md (project note)",
+   "url": "https://darkinterval.org/",
+   "read": "Project note.",
+   "grade": "",
+   "q": {
+    "prompt": "Why does a project about technology and catastrophe watch for financial crises?",
+    "options": [
+     "A crash can turn slow hardship into a political shock",
+     "Banks fund AI",
+     "To predict share prices",
+     "Crashes are caused by technology"
+    ],
+    "answer": 0
+   },
+   "figure": "",
+   "figureLabel": ""
+  },
+  {
+   "id": "extremes",
+   "section": 0,
+   "title": "After banking crises, the far right grows",
+   "body": "In 20 rich democracies, the far-right vote rose by about a third in the five years after a banking crisis: from roughly 6% to roughly 10% of the vote. Parliaments splintered and street protest rose too. The effects mostly faded within a decade.",
+   "quote": "",
+   "source": "Funke, Schularick & Trebesch (2016), Going to Extremes, CESifo WP 5553",
+   "url": "https://www.statewatch.org/news/2015/oct/financial-crises-cesifo-wp-5553.pdf",
+   "read": "Working paper read in full (pp. 1–35, main tables); journal version not read.",
+   "grade": "B for the pattern (not proven cause)",
+   "q": {
+    "prompt": "After a banking crisis, how much did the far-right vote typically rise?",
+    "options": [
+     "From 20% to 50%",
+     "It doubled",
+     "From about 6% to about 10%, a rise of about a third",
+     "Not at all"
+    ],
+    "answer": 2
+   },
+   "figure": "~⅓",
+   "figureLabel": "rise in the far-right vote within 5 years"
+  },
+  {
+   "id": "ordinary",
+   "section": 0,
+   "title": "Ordinary recessions do it too, but less",
+   "body": "Ordinary recessions also lifted the far-right vote. The gap between banking crises and ordinary recessions is clear only four to five years out, and only after 1950.",
+   "quote": "",
+   "source": "Funke, Schularick & Trebesch (2016), Going to Extremes, CESifo WP 5553",
+   "url": "https://www.statewatch.org/news/2015/oct/financial-crises-cesifo-wp-5553.pdf",
+   "read": "Working paper read in full (pp. 1–35, main tables); journal version not read.",
+   "grade": "C for “more than ordinary recessions”",
+   "q": {
+    "prompt": "Since 1950, how did banking crises compare with ordinary recessions?",
+    "options": [
+     "Only banking crises lifted the far right",
+     "Both lifted it; banking crises more, clearly so only after 4–5 years",
+     "Recessions lifted it more",
+     "Neither had any effect"
+    ],
+    "answer": 1
+   },
+   "figure": "",
+   "figureLabel": ""
+  },
+  {
+   "id": "prewar",
+   "section": 0,
+   "title": "Before 1939, any deep slump did the same",
+   "body": "Between the wars, ordinary recessions and severe non-financial slumps raised the far-right vote about as much as banking crises. That was the one era that ended in catastrophe, so it doesn't single out financial crises as the danger.",
+   "quote": "",
+   "source": "Funke, Schularick & Trebesch (2016), Going to Extremes, CESifo WP 5553",
+   "url": "https://www.statewatch.org/news/2015/oct/financial-crises-cesifo-wp-5553.pdf",
+   "read": "Working paper read in full (pp. 1–35, main tables); journal version not read. The pre-war comparison is in the text (p. 31), not the abstract.",
+   "grade": "D for “not after non-financial slumps”",
+   "q": {
+    "prompt": "What happened to the far-right vote after deep slumps before 1939?",
+    "options": [
+     "It fell",
+     "There is no data",
+     "Only banking crises raised it",
+     "Any deep slump raised it about as much"
+    ],
+    "answer": 3
+   },
+   "figure": "",
+   "figureLabel": ""
+  },
+  {
+   "id": "pair",
+   "section": 1,
+   "title": "The warning: debt and prices rising together",
+   "body": "Across 42 countries since 1950, crises often followed three years in which borrowing and asset prices both rose fast, in the same sector. For businesses, that means debt and share prices. For households, it means debt and house prices.",
+   "quote": "",
+   "source": "Greenwood, Hanson, Shleifer & Sørensen (2022), Predictable Financial Crises, HBS WP 20-130",
+   "url": "https://www.hbs.edu/ris/Publication%20Files/20-130_77e0879b-606a-4bbe-bd5a-1aa9dd77b6fe.pdf",
+   "read": "Working paper read in full (March 2021 draft, pp. 1–35, Tables 1–10); journal version and appendix not read.",
+   "grade": "B",
+   "q": {
+    "prompt": "What two things rising together came before many financial crises?",
+    "options": [
+     "Borrowing and asset prices, in the same sector",
+     "Interest rates and unemployment",
+     "Exports and the currency",
+     "Wages and prices"
+    ],
+    "answer": 0
+   },
+   "figure": "",
+   "figureLabel": ""
+  },
+  {
+   "id": "levels",
+   "section": 1,
+   "title": "Where the warning lines sit",
+   "body": "Businesses: debt up more than 9 points of GDP over three years, with real share prices up more than about 30%. Households: debt up more than 7.6 points, with real house prices up more than about 13.5%. These are the authors' cutoffs (the top fifth of debt growth and top third of price growth), which they measure as log changes; we show them as plain percentages.",
+   "quote": "",
+   "source": "Greenwood, Hanson, Shleifer & Sørensen (2022), Predictable Financial Crises, HBS WP 20-130",
+   "url": "https://www.hbs.edu/ris/Publication%20Files/20-130_77e0879b-606a-4bbe-bd5a-1aa9dd77b6fe.pdf",
+   "read": "Working paper read in full (March 2021 draft, pp. 1–35, Tables 1–10); journal version and appendix not read. Thresholds from p. 9 fn 8 and Table 1. The paper's price lines are log changes (26.56 and 12.67), equal to plain rises of 30.4% and 13.5%.",
+   "grade": "B",
+   "q": {
+    "prompt": "For households, what counts as the warning zone?",
+    "options": [
+     "Debt up over 7.6 points of GDP and real house prices up over 13.5%, over three years",
+     "Any rise in house prices",
+     "Debt above 100% of GDP",
+     "Mortgage rates above 7%"
+    ],
+    "answer": 0
+   },
+   "figure": "9 / 7.6",
+   "figureLabel": "points of GDP over 3 years: business / household debt"
+  },
+  {
+   "id": "odds",
+   "section": 1,
+   "title": "Four in ten, not a sure thing",
+   "body": "In either warning zone, a banking crisis followed within three years about four times in ten. With neither sign, it was about one in fourteen. About a third of crises came with no such warning.",
+   "quote": "",
+   "source": "Greenwood, Hanson, Shleifer & Sørensen (2022), Predictable Financial Crises, HBS WP 20-130",
+   "url": "https://www.hbs.edu/ris/Publication%20Files/20-130_77e0879b-606a-4bbe-bd5a-1aa9dd77b6fe.pdf",
+   "read": "Working paper read in full (March 2021 draft, pp. 1–35, Tables 1–10); journal version and appendix not read.",
+   "grade": "B, with the caveat below",
+   "q": {
+    "prompt": "How often did a crisis follow within three years when a sector was in the warning zone?",
+    "options": [
+     "Never",
+     "Always",
+     "About four times in ten",
+     "About one in a hundred"
+    ],
+    "answer": 2
+   },
+   "figure": "~40%",
+   "figureLabel": "crises within 3 years of a warning (vs ~7% without)"
+  },
+  {
+   "id": "caveat",
+   "section": 1,
+   "title": "The four-in-ten figure was fitted after the fact",
+   "body": "The cutoffs were chosen with hindsight, and about 50 crises, many from the 2007–08 wave, carry the result. Using only pre-2000 information, the business signal becomes borderline. Someone watching in real time should expect nearer a quarter to a third.",
+   "quote": "",
+   "source": "Greenwood, Hanson, Shleifer & Sørensen (2022), Predictable Financial Crises, HBS WP 20-130",
+   "url": "https://www.hbs.edu/ris/Publication%20Files/20-130_77e0879b-606a-4bbe-bd5a-1aa9dd77b6fe.pdf",
+   "read": "Working paper read in full (March 2021 draft, pp. 1–35, Tables 1–10); journal version and appendix not read. Table 5, row iv.",
+   "grade": "B for the pattern; treat the size as in-sample",
+   "q": {
+    "prompt": "Why treat the four-in-ten figure with care?",
+    "options": [
+     "It is a guess",
+     "It only covers the 1920s",
+     "It comes from one country",
+     "The cutoffs were set with hindsight from about 50 crises"
+    ],
+    "answer": 3
+   },
+   "figure": "",
+   "figureLabel": ""
+  },
+  {
+   "id": "debtonly",
+   "section": 1,
+   "title": "Debt alone is a weak warning",
+   "body": "Fast borrowing on its own predicted crises only weakly: one standard deviation more credit growth added about 5 points to the three-year odds. Business and household signals barely move together, so total debt hides them.",
+   "quote": "",
+   "source": "Greenwood, Hanson, Shleifer & Sørensen (2022), Predictable Financial Crises, HBS WP 20-130",
+   "url": "https://www.hbs.edu/ris/Publication%20Files/20-130_77e0879b-606a-4bbe-bd5a-1aa9dd77b6fe.pdf",
+   "read": "Working paper read in full (March 2021 draft, pp. 1–35, Tables 1–10); journal version and appendix not read. Tables 2–3.",
+   "grade": "C for “debt growth alone predicts a crisis”",
+   "q": {
+    "prompt": "Why does the Monitor track business and household debt separately?",
+    "options": [
+     "The two signals barely move together, and total debt hides them",
+     "The paper only covers households",
+     "Business debt doesn't matter",
+     "To make the chart busier"
+    ],
+    "answer": 0
+   },
+   "figure": "",
+   "figureLabel": ""
+  },
+  {
+   "id": "check",
+   "section": 2,
+   "title": "The test, run on US history",
+   "body": "Using public US data, households were in the warning zone from 2002 to early 2007, just before the 2008 crisis. Businesses haven't been in it at any point since 1990, where our check starts. This is a quarterly version of the paper's annual test.",
+   "quote": "",
+   "source": "BIS credit, OECD share prices, BLS CPI and BIS house prices via FRED (sources.md, 28 Dec 2026)",
+   "url": "https://fred.stlouisfed.org/series/QUSHAM770A",
+   "read": "Data fetched and computed 28 Dec 2026.",
+   "grade": "Data: A for BIS debt and house prices; B for OECD share prices",
+   "q": {
+    "prompt": "When was the US household sector in the warning zone?",
+    "options": [
+     "Never",
+     "1990–1995",
+     "2002 to early 2007",
+     "2015–2020"
+    ],
+    "answer": 2
+   },
+   "figure": "2002–07",
+   "figureLabel": "US households in the warning zone, before 2008"
+  },
+  {
+   "id": "now",
+   "section": 2,
+   "title": "Today, neither sector is in the zone",
+   "body": "Over the three years to mid-2026, US business debt fell 4.2 points of GDP while real share prices rose 32.5%. Household debt fell 4.9 points and real house prices fell 1.9%. Share prices alone are past the line, but a warning needs both.",
+   "quote": "",
+   "source": "FRED: QUSNAM770A, QUSHAM770A, SPASTT01USM661N, CPIAUCSL, QUSR628BIS",
+   "url": "https://darkinterval.org/#g19",
+   "read": "Computed 28 Dec 2026; the Monitor updates it daily.",
+   "grade": "Data: A for BIS debt and house prices; B for OECD share prices",
+   "q": {
+    "prompt": "Are US businesses in the warning zone today?",
+    "options": [
+     "Yes, because share prices rose over 30%",
+     "No: share prices rose fast, but business debt fell",
+     "Yes, because debt rose",
+     "There's no data"
+    ],
+    "answer": 1
+   },
+   "figure": "0 of 2",
+   "figureLabel": "sectors in the warning zone, Dec 2026"
+  },
+  {
+   "id": "aibonds",
+   "section": 3,
+   "title": "AI borrowing: a new signal, untested",
+   "body": "AI-related borrowing was about 31% of new investment-grade company bonds in 2026, up from under 6% in 2023. No study has tested it as a crisis warning, and it leaves out some private deals.",
+   "quote": "",
+   "source": "US Federal Reserve, Financial Stability Report, Nov 2026",
+   "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-borrowing-by-businesses-and-households.htm",
+   "read": "Web chapter read in full, incl. Box 2.2.",
+   "grade": "B as a measurement; untested as a warning",
+   "q": {
+    "prompt": "What do we know about AI's share of new company bonds as a crisis warning?",
+    "options": [
+     "It predicted 2008",
+     "It is irrelevant",
+     "It is proven",
+     "It has not been tested"
+    ],
+    "answer": 3
+   },
+   "figure": "31%",
+   "figureLabel": "AI-related share of new investment-grade bonds, 2026"
+  },
+  {
+   "id": "ai",
+   "section": 3,
+   "title": "What it means for AI",
+   "body": "If AI investment is financed by fast-rising debt while share prices soar, the business warning could light up. Today the debt half is missing. And the history says the bigger danger is the politics after a deep slump, whatever its cause.",
+   "quote": "",
+   "source": "reading/crash-signals.md (project note)",
+   "url": "https://darkinterval.org/",
+   "read": "Project note, drawing on the cards above.",
+   "grade": "",
+   "q": {
+    "prompt": "What would it take for the business warning to light up?",
+    "options": [
+     "Business debt rising over 9 points of GDP in three years while real share prices rise over 30%",
+     "AI adoption passing 50%",
+     "A recession",
+     "Share prices rising alone"
+    ],
+    "answer": 0
+   },
+   "figure": "",
+   "figureLabel": ""
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "s1",
+   "place": "A reviewer says",
+   "scene": "bank",
+   "setup": "\"Share prices are up a third in three years. That's a bubble, and a crash is coming.\"",
+   "question": "What's your strongest answer?",
+   "options": [
+    "Crashes can't be predicted at all",
+    "Agree: fast-rising shares always end in a crash",
+    "The warning needs debt rising fast too, and US business debt has fallen; rising shares alone were a weak signal",
+    "Share prices never matter"
+   ],
+   "answer": 2,
+   "reveal": "In the tested pattern, crises followed debt and prices rising together in the same sector. Share prices are past the line, but business debt fell over the same three years, so the business warning is off. It could still happen: a third of crises came with no warning.",
+   "cards": [
+    "pair",
+    "now"
+   ]
+  },
+  {
+   "id": "s2",
+   "place": "A reviewer says",
+   "scene": "ballot",
+   "setup": "\"Financial crises are uniquely dangerous for democracy. Ordinary downturns don't breed extremism.\"",
+   "question": "What's your strongest answer?",
+   "options": [
+    "Agree completely",
+    "Since 1950 banking crises lifted the far right more, but ordinary recessions lifted it too, and before 1939 any deep slump did",
+    "Recessions are worse",
+    "Neither affects politics"
+   ],
+   "answer": 1,
+   "reveal": "The financial-crisis effect is real but not unique. In the interwar years, the one era that ended in catastrophe, every kind of deep slump raised the far-right vote about as much.",
+   "cards": [
+    "ordinary",
+    "prewar"
+   ]
+  },
+  {
+   "id": "s3",
+   "place": "A reviewer says",
+   "scene": "chip",
+   "setup": "\"A third of new company bonds are for AI. That's the warning sign.\"",
+   "question": "What's your strongest answer?",
+   "options": [
+    "AI debt is always safe",
+    "Bonds don't matter",
+    "Agree: the share proves a bubble",
+    "It's worth watching, but nobody has tested it as a warning, and total business debt is falling"
+   ],
+   "answer": 3,
+   "reveal": "The AI share is a new measure of who is borrowing. The tested warning is about how fast total debt grows alongside prices. Who borrows may matter too, but that evidence isn't graded yet.",
+   "cards": [
+    "aibonds",
+    "debtonly"
+   ]
+  }
+ ],
+ "gaps": [
+  "OECD share-price index: which US index it uses isn't confirmed (OECD pages blocked)",
+  "Debt and house prices come from different quarters in the latest reading",
+  "Both papers read as working papers; the journal versions are not read",
+  "Our test is quarterly; the paper's is annual. The zone dates could shift slightly",
+  "Only the US so far; the paper covers 42 countries",
+  "Who borrows may matter (Müller & Verner 2024): abstract only, not graded",
+  "No replication of either paper found"
+ ]
+}
